@@ -1,0 +1,40 @@
+[DEBUG] bucket=direct_claude query='Claude Code for' params={'size': 10, 'sort': 'desc', 'sort_type': 'created_utc', 'after': 1767544877, 'q': 'Claude Code for'}
+[DEBUG] bucket=direct_claude query='I use Claude for' params={'size': 10, 'sort': 'desc', 'sort_type': 'created_utc', 'after': 1767544878, 'q': 'I use Claude for'}
+[DEBUG] bucket=direct_claude query='Claude helped me' params={'size': 10, 'sort': 'desc', 'sort_type': 'created_utc', 'after': 1767544879, 'q': 'Claude helped me'}
+[DEBUG] bucket=direct_claude query='using Claude for research' params={'size': 10, 'sort': 'desc', 'sort_type': 'created_utc', 'after': 1767544880, 'q': 'using Claude for research'}
+[DEBUG] bucket=direct_claude query='using Claude for studying' params={'size': 10, 'sort': 'desc', 'sort_type': 'created_utc', 'after': 1767544880, 'q': 'using Claude for studying'}
+[DEBUG] bucket=comparison query='Claude vs ChatGPT' params={'size': 10, 'sort': 'desc', 'sort_type': 'created_utc', 'after': 1767544881, 'q': 'Claude vs ChatGPT'}
+[DEBUG] bucket=comparison query='Claude Code vs Cursor' params={'size': 10, 'sort': 'desc', 'sort_type': 'created_utc', 'after': 1767544882, 'q': 'Claude Code vs Cursor'}
+[DEBUG] bucket=comparison query='Claude Pro vs ChatGPT Plus' params={'size': 10, 'sort': 'desc', 'sort_type': 'created_utc', 'after': 1767544883, 'q': 'Claude Pro vs ChatGPT Plus'}
+[DEBUG] bucket=comparison query='Opus 4.5 vs Sonnet 4.6' params={'size': 10, 'sort': 'desc', 'sort_type': 'created_utc', 'after': 1767544883, 'q': 'Opus 4.5 vs Sonnet 4.6'}
+[DEBUG] bucket=comparison query='best AI for coding Claude or ChatGPT' params={'size': 10, 'sort': 'desc', 'sort_type': 'created_utc', 'after': 1767544884, 'q': 'best AI for coding Claude or ChatGPT'}
+[DEBUG] bucket=workflow_use_case query='Claude Code workflow' params={'size': 10, 'sort': 'desc', 'sort_type': 'created_utc', 'after': 1767544885, 'q': 'Claude Code workflow'}
+[DEBUG] bucket=workflow_use_case query='Claude agents' params={'size': 10, 'sort': 'desc', 'sort_type': 'created_utc', 'after': 1767544886, 'q': 'Claude agents'}
+[DEBUG] bucket=workflow_use_case query='Claude Code best practices' params={'size': 10, 'sort': 'desc', 'sort_type': 'created_utc', 'after': 1767544887, 'q': 'Claude Code best practices'}
+[DEBUG] bucket=workflow_use_case query='ChatGPT Claude Cursor workflow' params={'size': 10, 'sort': 'desc', 'sort_type': 'created_utc', 'after': 1767544888, 'q': 'ChatGPT Claude Cursor workflow'}
+[DEBUG] bucket=workflow_use_case query='Claude subagents' params={'size': 10, 'sort': 'desc', 'sort_type': 'created_utc', 'after': 1767544888, 'q': 'Claude subagents'}
+[DEBUG] bucket=news query='Claude Sonnet 4.6' params={'size': 10, 'sort': 'desc', 'sort_type': 'created_utc', 'after': 1767544889, 'q': 'Claude Sonnet 4.6'}
+[DEBUG] bucket=news query='Claude Opus 4.5' params={'size': 10, 'sort': 'desc', 'sort_type': 'created_utc', 'after': 1767544890, 'q': 'Claude Opus 4.5'}
+[DEBUG] bucket=news query='Claude Code update' params={'size': 10, 'sort': 'desc', 'sort_type': 'created_utc', 'after': 1767544890, 'q': 'Claude Code update'}
+[DEBUG] bucket=news query='Claude 1M context' params={'size': 10, 'sort': 'desc', 'sort_type': 'created_utc', 'after': 1767544891, 'q': 'Claude 1M context'}
+[DEBUG] bucket=news query='Claude API update' params={'size': 10, 'sort': 'desc', 'sort_type': 'created_utc', 'after': 1767544892, 'q': 'Claude API update'}
+[DEBUG] bucket=trend_roundup query='my AI workflow' params={'size': 10, 'sort': 'desc', 'sort_type': 'created_utc', 'after': 1767544893, 'q': 'my AI workflow'}
+[DEBUG] bucket=trend_roundup query='AI stack 2026' params={'size': 10, 'sort': 'desc', 'sort_type': 'created_utc', 'after': 1767544894, 'q': 'AI stack 2026'}
+[DEBUG] bucket=trend_roundup query='best AI tools 2026' params={'size': 10, 'sort': 'desc', 'sort_type': 'created_utc', 'after': 1767544895, 'q': 'best AI tools 2026'}
+[DEBUG] bucket=trend_roundup query='favorite AI agents' params={'size': 10, 'sort': 'desc', 'sort_type': 'created_utc', 'after': 1767544895, 'q': 'favorite AI agents'}
+[DEBUG] bucket=trend_roundup query='what AI tools are you using' params={'size': 10, 'sort': 'desc', 'sort_type': 'created_utc', 'after': 1767544896, 'q': 'what AI tools are you using'}
+[DEBUG] bucket=reaction_opinion query='Claude is overrated' params={'size': 10, 'sort': 'desc', 'sort_type': 'created_utc', 'after': 1767544897, 'q': 'Claude is overrated'}
+[DEBUG] bucket=reaction_opinion query='Claude is bad at coding' params={'size': 10, 'sort': 'desc', 'sort_type': 'created_utc', 'after': 1767544898, 'q': 'Claude is bad at coding'}
+[DEBUG] bucket=reaction_opinion query='Claude Pro worth it' params={'size': 10, 'sort': 'desc', 'sort_type': 'created_utc', 'after': 1767544898, 'q': 'Claude Pro worth it'}
+[DEBUG] bucket=reaction_opinion query='Claude hallucinated' params={'size': 10, 'sort': 'desc', 'sort_type': 'created_utc', 'after': 1767544899, 'q': 'Claude hallucinated'}
+[DEBUG] bucket=reaction_opinion query='Claude impressed me' params={'size': 10, 'sort': 'desc', 'sort_type': 'created_utc', 'after': 1767544900, 'q': 'Claude impressed me'}
+Total rows collected before dedup: 0
+Total rows after dedup: 0
+Total rows after date filter: 0
+Counts by bucket:
+  direct_claude: 0
+  comparison: 0
+  workflow_use_case: 0
+  news: 0
+  trend_roundup: 0
+  reaction_opinion: 0
