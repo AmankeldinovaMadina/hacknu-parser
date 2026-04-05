@@ -1,0 +1,439 @@
+[
+  {
+    "name": "Campaign Start - Register Creator Content Checkpoints",
+    "active": false,
+    "settings": {},
+    "nodes": [
+      {
+        "id": "1",
+        "name": "Start Campaign",
+        "type": "n8n-nodes-base.webhook",
+        "typeVersion": 2,
+        "position": [260, 300],
+        "parameters": {
+          "httpMethod": "POST",
+          "path": "campaign-start",
+          "responseMode": "responseNode"
+        }
+      },
+      {
+        "id": "2",
+        "name": "Normalize Campaign Payload",
+        "type": "n8n-nodes-base.code",
+        "typeVersion": 2,
+        "position": [520, 300],
+        "parameters": {
+          "jsCode": "const body = $json.body ?? $json;\nconst required = ['campaign_id', 'platform', 'creator_handle', 'post_url', 'published_at'];\nfor (const key of required) {\n  if (!body[key]) throw new Error(`Missing required field: ${key}`);\n}\nreturn [{ json: {\n  campaign_id: String(body.campaign_id),\n  platform: String(body.platform).toLowerCase(),\n  creator_id: body.creator_id ?? null,\n  creator_handle: String(body.creator_handle),\n  creator_name: body.creator_name ?? null,\n  creator_followers: Number(body.creator_followers ?? 0),\n  creator_median_reach: Number(body.creator_median_reach ?? 0),\n  post_url: String(body.post_url),\n  content_id: body.content_id ?? null,\n  published_at: new Date(body.published_at).toISOString(),\n  campaign_goal: body.campaign_goal ?? 'awareness',\n  content_type: body.content_type ?? null,\n  topic: body.topic ?? null,\n  cta: body.cta ?? null,\n  notes: body.notes ?? null,\n  success_metrics: body.success_metrics ?? {\n    min_reach_vs_median_12h: 0.8,\n    min_reach_vs_median_24h: 1.1,\n    min_reach_vs_median_72h: 1.5,\n    min_engagement_rate_12h: 0.04,\n    min_engagement_rate_24h: 0.035,\n    min_engagement_rate_72h: 0.03,\n    min_comment_rate_24h: 0.002,\n    min_save_share_rate_72h: 0.01,\n    min_click_through_rate_72h: 0.008\n  },\n  label_policy: {\n    labels: ['scale', 'iterate', 'observe', 'stop'],\n    semantics: {\n      scale: 'Strong evidence the content/creator combination deserves budget or repetition now.',\n      iterate: 'Signal exists but the creative, hook, CTA, or audience framing should change before scaling.',\n      observe: 'Too early or too mixed to conclude; keep collecting signal.',\n      stop: 'Weak signal for this creator-content pairing under current framing.'\n    }\n  }\n}}];"
+        }
+      },
+      {
+        "id": "3",
+        "name": "Create Checkpoints",
+        "type": "n8n-nodes-base.code",
+        "typeVersion": 2,
+        "position": [790, 300],
+        "parameters": {
+          "jsCode": "const base = $json;\nconst published = new Date(base.published_at).getTime();\nconst checkpoints = [\n  { checkpoint_type: '12h', offset_hours: 12 },\n  { checkpoint_type: '24h', offset_hours: 24 },\n  { checkpoint_type: '72h', offset_hours: 72 }\n];\nreturn checkpoints.map((c) => ({\n  json: {\n    ...base,\n    checkpoint_type: c.checkpoint_type,\n    offset_hours: c.offset_hours,\n    checkpoint_at: new Date(published + c.offset_hours * 60 * 60 * 1000).toISOString(),\n    checkpoint_status: 'pending',\n    checkpoint_key: `${base.campaign_id}::${base.post_url}::${c.checkpoint_type}`\n  }\n}));"
+        }
+      },
+      {
+        "id": "4",
+        "name": "Save Checkpoints",
+        "type": "n8n-nodes-base.httpRequest",
+        "typeVersion": 4.2,
+        "position": [1060, 300],
+        "parameters": {
+          "method": "POST",
+          "url": "={{$env.CAMPAIGN_STORE_URL}}/campaign-checkpoints",
+          "sendBody": true,
+          "specifyBody": "json",
+          "jsonBody": "={{$json}}",
+          "options": {}
+        }
+      },
+      {
+        "id": "5",
+        "name": "Respond Success",
+        "type": "n8n-nodes-base.respondToWebhook",
+        "typeVersion": 1,
+        "position": [1310, 300],
+        "parameters": {
+          "respondWith": "json",
+          "responseBody": "={{ { ok: true, campaign_id: $json.campaign_id, checkpoint_type: $json.checkpoint_type, checkpoint_at: $json.checkpoint_at, checkpoint_key: $json.checkpoint_key } }}"
+        }
+      }
+    ],
+    "connections": {
+      "Start Campaign": {
+        "main": [
+          [
+            {
+              "node": "Normalize Campaign Payload",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Normalize Campaign Payload": {
+        "main": [
+          [
+            {
+              "node": "Create Checkpoints",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Create Checkpoints": {
+        "main": [
+          [
+            {
+              "node": "Save Checkpoints",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Save Checkpoints": {
+        "main": [
+          [
+            {
+              "node": "Respond Success",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "name": "Campaign Evaluation - Cron 12h 24h 72h Labeling",
+    "active": false,
+    "settings": {},
+    "nodes": [
+      {
+        "id": "10",
+        "name": "Hourly Cron",
+        "type": "n8n-nodes-base.scheduleTrigger",
+        "typeVersion": 1.2,
+        "position": [220, 300],
+        "parameters": {
+          "rule": {
+            "interval": [
+              {
+                "field": "hours",
+                "hoursInterval": 1
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "11",
+        "name": "Get Due Checkpoints",
+        "type": "n8n-nodes-base.httpRequest",
+        "typeVersion": 4.2,
+        "position": [470, 300],
+        "parameters": {
+          "method": "GET",
+          "url": "={{$env.CAMPAIGN_STORE_URL}}/campaign-checkpoints/due?before=",
+          "sendQuery": true,
+          "queryParameters": {
+            "parameters": [
+              {
+                "name": "before",
+                "value": "={{$now.toISO()}}"
+              },
+              {
+                "name": "status",
+                "value": "pending"
+              }
+            ]
+          },
+          "options": {}
+        }
+      },
+      {
+        "id": "12",
+        "name": "Explode Checkpoints",
+        "type": "n8n-nodes-base.code",
+        "typeVersion": 2,
+        "position": [720, 300],
+        "parameters": {
+          "jsCode": "const rows = Array.isArray($json) ? $json : ($json.items ?? []);\nreturn rows.map(row => ({ json: row }));"
+        }
+      },
+      {
+        "id": "13",
+        "name": "Split In Batches",
+        "type": "n8n-nodes-base.splitInBatches",
+        "typeVersion": 3,
+        "position": [970, 300],
+        "parameters": {
+          "batchSize": 1,
+          "options": {}
+        }
+      },
+      {
+        "id": "14",
+        "name": "Fetch Performance Metrics",
+        "type": "n8n-nodes-base.httpRequest",
+        "typeVersion": 4.2,
+        "position": [1220, 300],
+        "parameters": {
+          "method": "GET",
+          "url": "={{$env.METRICS_API_URL}}/content-performance",
+          "sendQuery": true,
+          "queryParameters": {
+            "parameters": [
+              {
+                "name": "platform",
+                "value": "={{$json.platform}}"
+              },
+              {
+                "name": "post_url",
+                "value": "={{$json.post_url}}"
+              },
+              {
+                "name": "creator_handle",
+                "value": "={{$json.creator_handle}}"
+              },
+              {
+                "name": "content_id",
+                "value": "={{$json.content_id || ''}}"
+              }
+            ]
+          },
+          "options": {}
+        }
+      },
+      {
+        "id": "15",
+        "name": "Merge Checkpoint + Metrics",
+        "type": "n8n-nodes-base.code",
+        "typeVersion": 2,
+        "position": [1480, 300],
+        "parameters": {
+          "jsCode": "const checkpoint = $('Split In Batches').item.json;\nconst metrics = $json;\nreturn [{ json: { ...checkpoint, metrics } }];"
+        }
+      },
+      {
+        "id": "16",
+        "name": "Compute Label",
+        "type": "n8n-nodes-base.code",
+        "typeVersion": 2,
+        "position": [1740, 300],
+        "parameters": {
+          "jsCode": "const item = $json;\nconst m = item.metrics ?? {};\nconst thresholds = item.success_metrics ?? {};\n\nconst views = Number(m.views ?? m.impressions ?? 0);\nconst likes = Number(m.likes ?? 0);\nconst comments = Number(m.comments ?? 0);\nconst shares = Number(m.shares ?? 0);\nconst saves = Number(m.saves ?? 0);\nconst clicks = Number(m.clicks ?? 0);\nconst engagementTotal = likes + comments + shares + saves;\nconst creatorMedianReach = Number(item.creator_median_reach ?? 0);\nconst followers = Number(item.creator_followers ?? 0);\n\nconst reachVsMedian = creatorMedianReach > 0 ? views / creatorMedianReach : 0;\nconst engagementRate = views > 0 ? engagementTotal / views : 0;\nconst commentRate = views > 0 ? comments / views : 0;\nconst saveShareRate = views > 0 ? (saves + shares) / views : 0;\nconst clickThroughRate = views > 0 ? clicks / views : 0;\nconst followerReachRate = followers > 0 ? views / followers : 0;\n\nconst cp = item.checkpoint_type;\nconst t = {\n  reach: cp === '12h' ? Number(thresholds.min_reach_vs_median_12h ?? 0.8) : cp === '24h' ? Number(thresholds.min_reach_vs_median_24h ?? 1.1) : Number(thresholds.min_reach_vs_median_72h ?? 1.5),\n  eng: cp === '12h' ? Number(thresholds.min_engagement_rate_12h ?? 0.04) : cp === '24h' ? Number(thresholds.min_engagement_rate_24h ?? 0.035) : Number(thresholds.min_engagement_rate_72h ?? 0.03),\n  comment: Number(thresholds.min_comment_rate_24h ?? 0.002),\n  saveShare: Number(thresholds.min_save_share_rate_72h ?? 0.01),\n  ctr: Number(thresholds.min_click_through_rate_72h ?? 0.008)\n};\n\nconst reasons = [];\nlet label = 'observe';\n\nconst strongReach = reachVsMedian >= t.reach;\nconst strongEng = engagementRate >= t.eng;\nconst strongComment = commentRate >= t.comment;\nconst strongSaveShare = saveShareRate >= t.saveShare;\nconst strongCtr = clickThroughRate >= t.ctr;\n\nif (strongReach) reasons.push('reach_above_creator_median');\nif (strongEng) reasons.push('engagement_above_threshold');\nif (strongComment) reasons.push('comment_depth_present');\nif (strongSaveShare) reasons.push('save_share_signal_present');\nif (strongCtr) reasons.push('click_signal_present');\n\nif ((strongReach && strongEng) || (cp === '72h' && strongReach && (strongSaveShare || strongCtr))) {\n  label = 'scale';\n} else if ((reachVsMedian >= 0.7 * t.reach && engagementRate >= 0.7 * t.eng) || (strongEng && !strongReach) || (strongReach && !strongEng)) {\n  label = 'iterate';\n  if (!strongReach) reasons.push('needs_stronger_distribution_or_creator_fit');\n  if (!strongEng) reasons.push('needs_better_hook_or_creative_resonance');\n} else if (cp === '12h' && views > 0) {\n  label = 'observe';\n  reasons.push('signal_still_early');\n} else {\n  label = 'stop';\n  reasons.push('weak_signal_for_current_creator_content_pairing');\n}\n\nconst labelMeaning = item.label_policy?.semantics?.[label] ?? null;\n\nreturn [{\n  json: {\n    ...item,\n    computed_metrics: {\n      views,\n      likes,\n      comments,\n      shares,\n      saves,\n      clicks,\n      engagement_total: engagementTotal,\n      reach_vs_creator_median: reachVsMedian,\n      engagement_rate: engagementRate,\n      comment_rate: commentRate,\n      save_share_rate: saveShareRate,\n      click_through_rate: clickThroughRate,\n      follower_reach_rate: followerReachRate\n    },\n    decision_label: label,\n    decision_reasons: reasons,\n    decision_label_meaning: labelMeaning,\n    evaluated_at: new Date().toISOString()\n  }\n}];"
+        }
+      },
+      {
+        "id": "17",
+        "name": "Save Evaluation",
+        "type": "n8n-nodes-base.httpRequest",
+        "typeVersion": 4.2,
+        "position": [2010, 300],
+        "parameters": {
+          "method": "POST",
+          "url": "={{$env.CAMPAIGN_STORE_URL}}/campaign-evaluations",
+          "sendBody": true,
+          "specifyBody": "json",
+          "jsonBody": "={{$json}}",
+          "options": {}
+        }
+      },
+      {
+        "id": "18",
+        "name": "Is Scale?",
+        "type": "n8n-nodes-base.if",
+        "typeVersion": 2.2,
+        "position": [2270, 300],
+        "parameters": {
+          "conditions": {
+            "options": {
+              "caseSensitive": true,
+              "typeValidation": "strict",
+              "version": 2
+            },
+            "conditions": [
+              {
+                "leftValue": "={{$json.decision_label}}",
+                "rightValue": "scale",
+                "operator": {
+                  "type": "string",
+                  "operation": "equals"
+                }
+              }
+            ],
+            "combinator": "and"
+          }
+        }
+      },
+      {
+        "id": "19",
+        "name": "Notify Scale Candidate",
+        "type": "n8n-nodes-base.httpRequest",
+        "typeVersion": 4.2,
+        "position": [2530, 220],
+        "parameters": {
+          "method": "POST",
+          "url": "={{$env.ALERT_WEBHOOK_URL}}",
+          "sendBody": true,
+          "specifyBody": "json",
+          "jsonBody": "={{ { campaign_id: $json.campaign_id, creator_handle: $json.creator_handle, platform: $json.platform, post_url: $json.post_url, checkpoint_type: $json.checkpoint_type, decision_label: $json.decision_label, decision_reasons: $json.decision_reasons, computed_metrics: $json.computed_metrics, message: 'Content qualifies for scale review.' } }}",
+          "options": {}
+        }
+      },
+      {
+        "id": "20",
+        "name": "Mark Checkpoint Processed",
+        "type": "n8n-nodes-base.httpRequest",
+        "typeVersion": 4.2,
+        "position": [2530, 380],
+        "parameters": {
+          "method": "PATCH",
+          "url": "={{$env.CAMPAIGN_STORE_URL}}/campaign-checkpoints/{{$json.checkpoint_key}}",
+          "sendBody": true,
+          "specifyBody": "json",
+          "jsonBody": "={{ { checkpoint_status: 'processed', decision_label: $json.decision_label, processed_at: $json.evaluated_at } }}",
+          "options": {}
+        }
+      }
+    ],
+    "connections": {
+      "Hourly Cron": {
+        "main": [
+          [
+            {
+              "node": "Get Due Checkpoints",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Get Due Checkpoints": {
+        "main": [
+          [
+            {
+              "node": "Explode Checkpoints",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Explode Checkpoints": {
+        "main": [
+          [
+            {
+              "node": "Split In Batches",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Split In Batches": {
+        "main": [
+          [
+            {
+              "node": "Fetch Performance Metrics",
+              "type": "main",
+              "index": 0
+            }
+          ],
+          []
+        ]
+      },
+      "Fetch Performance Metrics": {
+        "main": [
+          [
+            {
+              "node": "Merge Checkpoint + Metrics",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Merge Checkpoint + Metrics": {
+        "main": [
+          [
+            {
+              "node": "Compute Label",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Compute Label": {
+        "main": [
+          [
+            {
+              "node": "Save Evaluation",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Save Evaluation": {
+        "main": [
+          [
+            {
+              "node": "Is Scale?",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Is Scale?": {
+        "main": [
+          [
+            {
+              "node": "Notify Scale Candidate",
+              "type": "main",
+              "index": 0
+            }
+          ],
+          [
+            {
+              "node": "Mark Checkpoint Processed",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Notify Scale Candidate": {
+        "main": [
+          [
+            {
+              "node": "Mark Checkpoint Processed",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Mark Checkpoint Processed": {
+        "main": [
+          [
+            {
+              "node": "Split In Batches",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      }
+    }
+  }
+]

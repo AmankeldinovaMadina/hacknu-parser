@@ -6,6 +6,7 @@ It contains two independent scrapers:
 
 1. YouTube scraper
 2. X/Twitter scraper
+3. Reddit scraper
 
 The analysis narrative, conclusions, and strategy write-up are maintained in a separate document.
 
@@ -19,6 +20,7 @@ Web sources used by this repository:
 2. X/Twitter public search results via Apify actor fallback for resilience testing.
 3. YouTube public search results via Apify actor.
 4. YouTube channel metadata and latest uploads via YouTube Data API (optional enrichment path).
+5. Reddit public submissions via PullPush API (`/reddit/search/submission`).
 
 Why these sources were prioritized:
 
@@ -41,6 +43,9 @@ scrapers/
     README.md
     config/
     data/
+  reddit/
+    reddit.py
+    data/
 ```
 
 ## Scraper Summary
@@ -49,6 +54,7 @@ scrapers/
 |---|---|---|---|
 | YouTube | `scrapers/youtube/pipeline.py` | `scrapers/youtube/queries_only.txt` | `videos`, `video_query_map`, `creator_scores` |
 | X/Twitter | `scrapers/twitter/x_pipeline.py` | `scrapers/twitter/config/queries.yaml`, `scrapers/twitter/config/thresholds.yaml` | `x_posts`, `x_claude_posts`, `x_post_query_map`, `x_wave_summary`, `x_watchlist`, `x_pipeline_status` |
+| Reddit | `scrapers/reddit/reddit.py` | built-in `QUERY_BUCKETS` in script | `scrapers/reddit/data/reddit_claude_pullpush.csv`, `scrapers/reddit/data/reddit_claude_pullpush.json` |
 
 ## Query Design Logic
 
@@ -76,6 +82,12 @@ Reasoning behind this structure:
 1. Direct queries improve precision for immediate signal.
 2. Comparison and workflow queries discover transferable growth mechanics.
 3. Bucket-level controls improve operational safety under time and quota constraints.
+
+Reddit query logic:
+
+1. Bucketed query groups are embedded in `scrapers/reddit/reddit.py` (`QUERY_BUCKETS`).
+2. Queries are balanced between direct Claude intent, comparisons, workflow, news, trend/roundup, and opinion.
+3. Collection uses recent-time filtering (`--days-back`), dedup by `post_id`, and engagement-aware sorting.
 
 ## Shared Setup
 
@@ -122,6 +134,34 @@ source .venv/bin/activate
 python scrapers/twitter/x_pipeline.py
 ```
 
+### Run Reddit scraper
+
+```bash
+source .venv/bin/activate
+python scrapers/reddit/reddit.py
+```
+
+Useful Reddit flags:
+
+- `--days-back 7` to control recency window.
+- `--size-per-query 20` to control collection volume.
+- `--field q|title|selftext` to choose search field.
+- `--output-prefix scrapers/reddit/data/reddit_claude_pullpush` to control output location.
+
+### Run Content-Category Relabeling (Google Sheets)
+
+```bash
+source .venv/bin/activate
+python scrapers/relabel_content_category.py --workers 12
+```
+
+Useful relabel flags:
+
+- `--overwrite` to reclassify already-labeled rows.
+- `--youtube-all-rows` to classify all YouTube rows (not only Claude-related rows).
+- `--limit-youtube N` and `--limit-twitter N` for smoke runs.
+- `--workers 8|12|16` to tune speed vs API pressure.
+
 ## Reliability and Cost Controls
 
 Both scrapers support production-safe controls:
@@ -136,6 +176,8 @@ Primary control variables:
 
 - YouTube: `PIPELINE_RESUME_ENABLED`, `PIPELINE_STATE_DIR`, `APIFY_USE_CACHE`, `APIFY_CACHE_DIR`
 - X/Twitter: `X_PIPELINE_RESUME_ENABLED`, `X_PIPELINE_STATE_DIR`, `X_APIFY_USE_CACHE`, `X_APIFY_CACHE_DIR`, `X_MAX_QUERIES_PER_RUN`
+- Reddit: `--days-back`, `--size-per-query`, request retries/backoff in `scrapers/reddit/reddit.py`
+- Relabeling: `.state/relabel_content_category_cache.json` and `.state/relabel_content_category_last_run.json`
 
 ## Practical Struggles Encountered
 
@@ -146,6 +188,7 @@ The following scraper issues were encountered during implementation and test run
 3. Placeholder/no-result payloads that look structurally valid but contain no usable posts.
 4. Interrupted runs before final sync, which can make sheets appear stale even when data was scraped.
 5. Variable payload quality across query types (some broad queries return much lower valid-row rates).
+6. Long end-to-end relabel times on large sheets when using single-threaded classification.
 
 Mitigations implemented in code and config:
 
@@ -154,6 +197,7 @@ Mitigations implemented in code and config:
 3. Query-level status instrumentation in `x_pipeline_status`.
 4. Guardrails for early stop on repeated failures or demo-only results.
 5. Recovery sync path to write already-scraped checkpoint data to Sheets.
+6. Parallelized relabeling with cache reuse and compact prompts for faster turnaround.
 
 ## Tradeoffs
 
@@ -164,12 +208,15 @@ Design tradeoffs made for this hackathon build:
 3. Strict validity filtering improves dataset cleanliness, but may drop ambiguous rows that could still hold weak signal.
 4. Resume and checkpoint consistency were prioritized over maximum single-run speed.
 5. Focus was kept on X/Twitter + YouTube first to ensure depth and operational quality before expanding to additional platforms.
+6. Reddit uses PullPush public submission endpoint for speed and simplicity, trading off coverage granularity versus official API ecosystems.
 
 ## Data Locations
 
 - YouTube checkpoints and cache are configured by `.env` paths.
 - X/Twitter stage outputs are written under `scrapers/twitter/data`.
 - X/Twitter checkpoint files are written under `scrapers/twitter/.state`.
+- Reddit outputs are written under `scrapers/reddit/data`.
+- Relabel run artifacts are stored in `.state/relabel_content_category_*.json`.
 
 ## Troubleshooting
 
@@ -181,3 +228,4 @@ Design tradeoffs made for this hackathon build:
 ## Detailed Scraper Notes
 
 For X/Twitter-specific stage behavior and config details, see `scrapers/twitter/README.md`.
+For Reddit collector specifics, see `scrapers/reddit/reddit.py` docstring and CLI help.
