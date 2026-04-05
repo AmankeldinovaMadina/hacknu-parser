@@ -1,0 +1,44 @@
+{
+  "bucket_id": "A",
+  "bucket_name": "direct_claude",
+  "query": "\"Claude\" OR \"Anthropic Claude\" lang:en",
+  "actor_input": {
+    "searchTerms": [
+      "\"Claude\" OR \"Anthropic Claude\" lang:en"
+    ],
+    "maxItems": 5
+  },
+  "items": [
+    {
+      "demo": true
+    },
+    {
+      "demo": true
+    },
+    {
+      "demo": true
+    },
+    {
+      "demo": true
+    },
+    {
+      "demo": true
+    },
+    {
+      "demo": true
+    },
+    {
+      "demo": true
+    },
+    {
+      "demo": true
+    },
+    {
+      "demo": true
+    },
+    {
+      "demo": true
+    }
+  ],
+  "run_label": "20260404_210828"
+}

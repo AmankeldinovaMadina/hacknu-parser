@@ -1,0 +1,63 @@
+{
+  "bucket_id": "MOVETEST",
+  "bucket_name": "tweet_scraper_switch_test",
+  "query": "\"Claude\" lang:en",
+  "actor_input": {
+    "searchTerms": [
+      "\"Claude\" lang:en"
+    ],
+    "maxItems": 50,
+    "sort": "Latest + Top",
+    "includeSearchTerms": true,
+    "tweetLanguage": "en"
+  },
+  "actor_input_used": {
+    "searchTerms": [
+      "\"Claude\" lang:en"
+    ],
+    "maxItems": 50,
+    "sort": "Latest + Top",
+    "includeSearchTerms": true,
+    "tweetLanguage": "en"
+  },
+  "items": [
+    {
+      "noResults": true
+    },
+    {
+      "noResults": true
+    },
+    {
+      "noResults": true
+    },
+    {
+      "noResults": true
+    },
+    {
+      "noResults": true
+    },
+    {
+      "noResults": true
+    },
+    {
+      "noResults": true
+    },
+    {
+      "noResults": true
+    },
+    {
+      "noResults": true
+    },
+    {
+      "noResults": true
+    }
+  ],
+  "candidate_items_count": 10,
+  "valid_items_count": 0,
+  "skipped_demo_count": 0,
+  "skipped_invalid_count": 10,
+  "collect_failed": false,
+  "collection_status": "live_success",
+  "warning": "actor returned items but none looked like real tweets (demo_skipped=0, invalid_skipped=10). Try sort=Top or Latest + Top and remove until: from queries.",
+  "run_label": "20260404_225536"
+}

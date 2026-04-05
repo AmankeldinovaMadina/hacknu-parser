@@ -2,3 +2,4 @@ openai>=1.40.0
 requests>=2.32.0
 gspread>=6.1.2
 python-dotenv>=1.0.1
+PyYAML>=6.0.2

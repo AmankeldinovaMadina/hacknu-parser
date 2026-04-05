@@ -1,0 +1,58 @@
+content_category:
+  - comparison
+  - tutorial_demo
+  - use_case
+  - information
+  - opinion_reaction
+  - showcase_output
+
+primary_topic:
+  - developer_tools_coding_workflow
+  - business_automation_operations
+  - personal_productivity
+  - content_creation_social_media
+  - solo_building_indiehacking
+  - ai_philosophy_future_of_work
+  - experimental_projects
+  - finance
+  - self_tracking_personal_data
+  - general_tech_interest
+
+hook_type:
+  - comparison
+  - surprising_result
+  - tutorial_promise
+  - productivity_gain
+  - hot_take
+  - news_update
+  - experiment
+  - personal_story
+  - ranking
+  - controversy
+
+winner_claimed:
+  - claude
+  - competitor
+  - mixed
+  - no_clear_winner
+  - not_applicable
+
+event_type:
+  - launch_release
+  - feature_update
+  - comparison_wave
+  - creator_trend
+  - benchmark_news
+  - controversy
+  - general_discussion
+  - unknown
+
+is_claude_relevant:
+  - yes_primary
+  - yes_secondary
+  - no
+
+claude_mention_strength:
+  - primary_subject
+  - major_secondary_subject
+  - minor_mention

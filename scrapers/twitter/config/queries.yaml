@@ -1,0 +1,64 @@
+buckets:
+  - id: A
+    name: direct_claude
+    schedule: daily
+    queries:
+      - '"Claude" OR "Anthropic Claude" lang:en'
+      - '"Claude 4" OR "Claude Sonnet" OR "Claude Opus" lang:en'
+      - '"How I use Claude" OR "Claude workflow" lang:en'
+      - '"Claude Projects" OR "Claude prompts" lang:en'
+
+  - id: B
+    name: comparisons
+    schedule: daily
+    queries:
+      - '"Claude vs ChatGPT" lang:en'
+      - '"Claude vs Gemini" lang:en'
+      - '"Claude" AND "ChatGPT" lang:en'
+      - '"Claude" AND "Gemini" lang:en'
+      - '"best AI for coding" lang:en'
+      - '"best AI for writing" lang:en'
+      - '"best AI for research" lang:en'
+
+  - id: C
+    name: workflows_use_cases
+    schedule: thrice_weekly
+    queries:
+      - '"Claude" AND (coding OR developer OR debug OR repo) lang:en'
+      - '"Claude" AND (writing OR content OR copywriting) lang:en'
+      - '"Claude" AND (research OR papers OR literature) lang:en'
+      - '"Claude" AND (productivity OR workflow OR automation) lang:en'
+      - '"Claude for founders" lang:en'
+      - '"Claude for PMs" lang:en'
+      - '"Claude for students" lang:en'
+
+  - id: D
+    name: opinion_reaction
+    schedule: thrice_weekly
+    queries:
+      - '"switched to Claude" lang:en'
+      - '"Claude is underrated" lang:en'
+      - '"Claude is overhyped" lang:en'
+      - '"Claude changed my workflow" lang:en'
+      - '"my thoughts on Claude" lang:en'
+      - '"Claude is better than" lang:en'
+      - '"Claude beats" lang:en'
+
+  - id: E
+    name: news_releases_benchmarks
+    schedule: daily
+    queries:
+      - '"Claude" AND (update OR release OR launch OR benchmark OR announcement) lang:en'
+      - '"Anthropic" AND (launch OR release OR update OR funding) lang:en'
+      - '"Claude benchmark" lang:en'
+      - '"Claude new features" lang:en'
+
+  - id: F
+    name: broader_discovery
+    schedule: weekly
+    queries:
+      - '"best AI tools for developers" lang:en'
+      - '"my AI stack" lang:en'
+      - '"replaced ChatGPT with" lang:en'
+      - '"AI tools for founders" lang:en'
+      - '"AI tools for creators" lang:en'

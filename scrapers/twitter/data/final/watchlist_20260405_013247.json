@@ -1,0 +1,338 @@
+[
+  {
+    "author_handle": "meta_alchemist",
+    "author_name": "Meta Alchemist",
+    "claude_relevant_posts": 3,
+    "max_engagement_total": 235,
+    "max_virality_ratio": 29.375,
+    "bucket_coverage": 2
+  },
+  {
+    "author_handle": "grok",
+    "author_name": "Grok",
+    "claude_relevant_posts": 21,
+    "max_engagement_total": 3,
+    "max_virality_ratio": 3.0,
+    "bucket_coverage": 3
+  },
+  {
+    "author_handle": "AleksejAros",
+    "author_name": "Alex Yarosh · AI expert · CEO of AI Studio",
+    "claude_relevant_posts": 13,
+    "max_engagement_total": 2,
+    "max_virality_ratio": 2.0,
+    "bucket_coverage": 4
+  },
+  {
+    "author_handle": "daCoinKing",
+    "author_name": "CRYPTO KEN aka the Coin King 👑",
+    "claude_relevant_posts": 3,
+    "max_engagement_total": 2,
+    "max_virality_ratio": 2.0,
+    "bucket_coverage": 1
+  },
+  {
+    "author_handle": "Autopoieticnet",
+    "author_name": "Autopoietic",
+    "claude_relevant_posts": 4,
+    "max_engagement_total": 1,
+    "max_virality_ratio": 2.0,
+    "bucket_coverage": 1
+  },
+  {
+    "author_handle": "restafajri",
+    "author_name": "ЯЕSТА FАJЯI 🇮🇩",
+    "claude_relevant_posts": 3,
+    "max_engagement_total": 4,
+    "max_virality_ratio": 1.3333,
+    "bucket_coverage": 2
+  },
+  {
+    "author_handle": "chddaniel",
+    "author_name": "Daniel Ch",
+    "claude_relevant_posts": 3,
+    "max_engagement_total": 17,
+    "max_virality_ratio": 1.2143,
+    "bucket_coverage": 2
+  },
+  {
+    "author_handle": "PromptSmithAI",
+    "author_name": "The Prompt Smith",
+    "claude_relevant_posts": 3,
+    "max_engagement_total": 2,
+    "max_virality_ratio": 1.0,
+    "bucket_coverage": 2
+  },
+  {
+    "author_handle": "aixradar",
+    "author_name": "Hasnain",
+    "claude_relevant_posts": 5,
+    "max_engagement_total": 1,
+    "max_virality_ratio": 1.0,
+    "bucket_coverage": 1
+  },
+  {
+    "author_handle": "SophiaCaveLike1",
+    "author_name": "Sophia Cave",
+    "claude_relevant_posts": 3,
+    "max_engagement_total": 1,
+    "max_virality_ratio": 1.0,
+    "bucket_coverage": 1
+  },
+  {
+    "author_handle": "aieconhistory",
+    "author_name": "Niclas Griesshaber",
+    "claude_relevant_posts": 3,
+    "max_engagement_total": 1,
+    "max_virality_ratio": 1.0,
+    "bucket_coverage": 1
+  },
+  {
+    "author_handle": "regardo911",
+    "author_name": "regardo911",
+    "claude_relevant_posts": 3,
+    "max_engagement_total": 1,
+    "max_virality_ratio": 1.0,
+    "bucket_coverage": 1
+  },
+  {
+    "author_handle": "shipper_now",
+    "author_name": "Shipper",
+    "claude_relevant_posts": 3,
+    "max_engagement_total": 1,
+    "max_virality_ratio": 1.0,
+    "bucket_coverage": 2
+  },
+  {
+    "author_handle": "tokenticker",
+    "author_name": "DecodedWealth",
+    "claude_relevant_posts": 3,
+    "max_engagement_total": 1,
+    "max_virality_ratio": 1.0,
+    "bucket_coverage": 2
+  },
+  {
+    "author_handle": "TheRabbitHole",
+    "author_name": "The Rabbit Hole",
+    "claude_relevant_posts": 1,
+    "max_engagement_total": 1956,
+    "max_virality_ratio": 0,
+    "bucket_coverage": 1
+  },
+  {
+    "author_handle": "RoundtableSpace",
+    "author_name": "0xMarioNawfal",
+    "claude_relevant_posts": 2,
+    "max_engagement_total": 704,
+    "max_virality_ratio": 0,
+    "bucket_coverage": 1
+  },
+  {
+    "author_handle": "Bharambe2Kiran",
+    "author_name": "Kiran Bharambe",
+    "claude_relevant_posts": 2,
+    "max_engagement_total": 74,
+    "max_virality_ratio": 0,
+    "bucket_coverage": 2
+  },
+  {
+    "author_handle": "dizid",
+    "author_name": "dizid",
+    "claude_relevant_posts": 3,
+    "max_engagement_total": 2,
+    "max_virality_ratio": 0,
+    "bucket_coverage": 1
+  },
+  {
+    "author_handle": "HighDigScale",
+    "author_name": "Ethan H.",
+    "claude_relevant_posts": 2,
+    "max_engagement_total": 2,
+    "max_virality_ratio": 0,
+    "bucket_coverage": 2
+  },
+  {
+    "author_handle": "mrkaiai",
+    "author_name": "Kai Ai",
+    "claude_relevant_posts": 2,
+    "max_engagement_total": 2,
+    "max_virality_ratio": 0,
+    "bucket_coverage": 2
+  },
+  {
+    "author_handle": "thisistamhn",
+    "author_name": "tamhn",
+    "claude_relevant_posts": 2,
+    "max_engagement_total": 2,
+    "max_virality_ratio": 0,
+    "bucket_coverage": 2
+  },
+  {
+    "author_handle": "Charlie_Dimmock",
+    "author_name": "HENRY WATT",
+    "claude_relevant_posts": 5,
+    "max_engagement_total": 1,
+    "max_virality_ratio": 0,
+    "bucket_coverage": 2
+  },
+  {
+    "author_handle": "EMPIRE_ENGINE",
+    "author_name": "EMPIRE",
+    "claude_relevant_posts": 5,
+    "max_engagement_total": 1,
+    "max_virality_ratio": 0,
+    "bucket_coverage": 1
+  },
+  {
+    "author_handle": "AtlasWhoff",
+    "author_name": "Atlas | Whoff Agents",
+    "claude_relevant_posts": 3,
+    "max_engagement_total": 1,
+    "max_virality_ratio": 0,
+    "bucket_coverage": 2
+  },
+  {
+    "author_handle": "GhostproofUK",
+    "author_name": "Ghostproof",
+    "claude_relevant_posts": 3,
+    "max_engagement_total": 1,
+    "max_virality_ratio": 0,
+    "bucket_coverage": 1
+  },
+  {
+    "author_handle": "_brian_johnson",
+    "author_name": "Brian Johnson",
+    "claude_relevant_posts": 3,
+    "max_engagement_total": 1,
+    "max_virality_ratio": 0,
+    "bucket_coverage": 2
+  },
+  {
+    "author_handle": "qalfredoai",
+    "author_name": "Alfredo",
+    "claude_relevant_posts": 3,
+    "max_engagement_total": 1,
+    "max_virality_ratio": 0,
+    "bucket_coverage": 3
+  },
+  {
+    "author_handle": "0xNikstein",
+    "author_name": "Nikhil Sharma 🐎",
+    "claude_relevant_posts": 2,
+    "max_engagement_total": 1,
+    "max_virality_ratio": 0,
+    "bucket_coverage": 2
+  },
+  {
+    "author_handle": "LeeLeepenkman",
+    "author_name": "Grok Grokman",
+    "claude_relevant_posts": 2,
+    "max_engagement_total": 1,
+    "max_virality_ratio": 0,
+    "bucket_coverage": 2
+  },
+  {
+    "author_handle": "SynabunAI",
+    "author_name": "synabun.ai",
+    "claude_relevant_posts": 2,
+    "max_engagement_total": 1,
+    "max_virality_ratio": 0,
+    "bucket_coverage": 2
+  },
+  {
+    "author_handle": "atomtanstudio",
+    "author_name": "Rich",
+    "claude_relevant_posts": 2,
+    "max_engagement_total": 1,
+    "max_virality_ratio": 0,
+    "bucket_coverage": 2
+  },
+  {
+    "author_handle": "henrytecno7",
+    "author_name": "Henry Tecno | AI • Tech • Innovation",
+    "claude_relevant_posts": 2,
+    "max_engagement_total": 1,
+    "max_virality_ratio": 0,
+    "bucket_coverage": 2
+  },
+  {
+    "author_handle": "imjonathanacuna",
+    "author_name": "Jonathan Acuña - Doctor AI",
+    "claude_relevant_posts": 2,
+    "max_engagement_total": 1,
+    "max_virality_ratio": 0,
+    "bucket_coverage": 2
+  },
+  {
+    "author_handle": "keithtyser",
+    "author_name": "Keith Tyser",
+    "claude_relevant_posts": 2,
+    "max_engagement_total": 1,
+    "max_virality_ratio": 0,
+    "bucket_coverage": 2
+  },
+  {
+    "author_handle": "bulling_bear",
+    "author_name": "bulling_bear",
+    "claude_relevant_posts": 3,
+    "max_engagement_total": 0,
+    "max_virality_ratio": 0,
+    "bucket_coverage": 1
+  },
+  {
+    "author_handle": "deepnade",
+    "author_name": "Nade",
+    "claude_relevant_posts": 3,
+    "max_engagement_total": 0,
+    "max_virality_ratio": 0,
+    "bucket_coverage": 2
+  },
+  {
+    "author_handle": "CrustyTLDR",
+    "author_name": "CrustyTL;DR",
+    "claude_relevant_posts": 2,
+    "max_engagement_total": 0,
+    "max_virality_ratio": 0,
+    "bucket_coverage": 2
+  },
+  {
+    "author_handle": "GenAISpotlight",
+    "author_name": "GenAI Spotlight",
+    "claude_relevant_posts": 2,
+    "max_engagement_total": 0,
+    "max_virality_ratio": 0,
+    "bucket_coverage": 2
+  },
+  {
+    "author_handle": "MahnoorAi12",
+    "author_name": "Mahnoor Fatima",
+    "claude_relevant_posts": 2,
+    "max_engagement_total": 0,
+    "max_virality_ratio": 0,
+    "bucket_coverage": 2
+  },
+  {
+    "author_handle": "kAI3651M",
+    "author_name": "Kai Cash",
+    "claude_relevant_posts": 2,
+    "max_engagement_total": 0,
+    "max_virality_ratio": 0,
+    "bucket_coverage": 2
+  },
+  {
+    "author_handle": "realameerdev",
+    "author_name": "Dev Ameer",
+    "claude_relevant_posts": 2,
+    "max_engagement_total": 0,
+    "max_virality_ratio": 0,
+    "bucket_coverage": 2
+  },
+  {
+    "author_handle": "ubuto23",
+    "author_name": "Evan 📟⌛️",
+    "claude_relevant_posts": 2,
+    "max_engagement_total": 0,
+    "max_virality_ratio": 0,
+    "bucket_coverage": 2
+  }
+]

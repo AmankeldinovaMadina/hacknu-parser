@@ -1,0 +1,6 @@
+buckets:
+  - id: REALTEST
+    name: twitterapiio_real_data_test
+    schedule: adhoc
+    queries:
+      - "from:OpenAI lang:en -is:retweet"

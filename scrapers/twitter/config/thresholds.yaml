@@ -1,0 +1,8 @@
+watchlist_promotion:
+  min_claude_relevant_posts: 3
+  min_virality_ratio: 2.5
+  min_engagement_total_single_post: 500
+  appears_in_n_buckets: 2
+
+wave_detection:
+  min_cluster_size: 5

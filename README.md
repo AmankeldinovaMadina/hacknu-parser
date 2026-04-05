@@ -1,28 +1,85 @@
-# Claude Growth Parsing Pipeline (Apify + OpenAI + Google Sheets)
+# Claude Growth Scrapers
 
-This pipeline does exactly what you requested:
-1. Pulls YouTube videos from Apify using queries in `queries_only.txt`
-2. Deduplicates videos and keeps query-to-video mapping
-3. AI-labels classification fields using OpenAI
-4. Computes growth metrics (`virality_ratio`, engagement ratios, etc.)
-5. Derives creator importance from video-level outcomes
-6. Writes results to Google Sheets
+This repository is focused on scraper infrastructure only.
 
-## Files
+It contains two independent scrapers:
 
-- `pipeline.py`: main pipeline
-- `queries_only.txt`: query list (one query per line)
-- `.env.example`: required environment variables
-- `requirements.txt`: Python dependencies
+1. YouTube scraper
+2. X/Twitter scraper
 
-## Prerequisites
+The analysis narrative, conclusions, and strategy write-up are maintained in a separate document.
 
-- Python 3.10+
-- Apify account + actor that supports YouTube search
-- OpenAI API key
-- Google Cloud service account with Sheets access
+## Scope and Source Choice
 
-## 1) Install dependencies
+This implementation prioritizes platforms where public discussion about Claude is both high-volume and technically accessible from free tiers.
+
+Web sources used by this repository:
+
+1. X/Twitter public search results via `twitterapi.io` (primary provider in current runs).
+2. X/Twitter public search results via Apify actor fallback for resilience testing.
+3. YouTube public search results via Apify actor.
+4. YouTube channel metadata and latest uploads via YouTube Data API (optional enrichment path).
+
+Why these sources were prioritized:
+
+1. High signal density for product discourse and comparisons.
+2. Publicly reachable data paths without login-wall scraping.
+3. Practical support for pagination, retries, and scheduled monitoring.
+4. Good fit for a 24-hour build where reliability matters as much as volume.
+
+## Folder Layout
+
+```text
+scrapers/
+  youtube/
+    pipeline.py
+    queries_only.txt
+    queries_smoke.txt
+    queries.md
+  twitter/
+    x_pipeline.py
+    README.md
+    config/
+    data/
+```
+
+## Scraper Summary
+
+| Scraper | Entry point | Query/config source | Main outputs |
+|---|---|---|---|
+| YouTube | `scrapers/youtube/pipeline.py` | `scrapers/youtube/queries_only.txt` | `videos`, `video_query_map`, `creator_scores` |
+| X/Twitter | `scrapers/twitter/x_pipeline.py` | `scrapers/twitter/config/queries.yaml`, `scrapers/twitter/config/thresholds.yaml` | `x_posts`, `x_claude_posts`, `x_post_query_map`, `x_wave_summary`, `x_watchlist`, `x_pipeline_status` |
+
+## Query Design Logic
+
+The query sets are structured to balance precision (high Claude relevance) and recall (broader discovery).
+
+YouTube query logic:
+
+1. Seed terms target direct Claude intent and competitor framing.
+2. Queries are broad enough to catch creator-led narratives, not only official announcements.
+3. Query-to-video mapping is preserved to audit which search intents generate useful rows.
+
+X/Twitter query logic:
+
+1. Bucketed query strategy in `scrapers/twitter/config/queries.yaml`:
+  - direct Claude mentions
+  - competitor comparisons
+  - workflow/use-case intent
+  - opinion/reaction patterns
+  - release/benchmark/news patterns
+2. Buckets allow selective runs (`X_ONLY_BUCKETS`) when debugging cost or quality.
+3. Status tab output is used to measure query quality (`valid_items_count`, placeholder/no-results rate).
+
+Reasoning behind this structure:
+
+1. Direct queries improve precision for immediate signal.
+2. Comparison and workflow queries discover transferable growth mechanics.
+3. Bucket-level controls improve operational safety under time and quota constraints.
+
+## Shared Setup
+
+### 1) Install dependencies
 
 ```bash
 python3 -m venv .venv
@@ -30,124 +87,97 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-## 2) Configure environment
+### 2) Configure environment
 
 ```bash
 cp .env.example .env
 ```
 
-Edit `.env` and fill:
+Required baseline variables in `.env`:
+
 - `APIFY_TOKEN`
-- `APIFY_ACTOR_ID`
-- `OPENAI_API_KEY`
 - `GOOGLE_SERVICE_ACCOUNT_FILE`
 - `GOOGLE_SHEETS_SPREADSHEET_ID`
+- `X_GOOGLE_SHEETS_SPREADSHEET_ID`
 
-Optional for exact median baseline:
-- `YOUTUBE_API_KEY`
-- `YOUTUBE_USE_API_FOR_CHANNEL_MEDIAN=true`
+Optional, depending on enabled features:
 
-Optional HTTP tuning (already used by the script):
-- `HTTP_CONNECT_TIMEOUT_SECONDS` (default 10)
-- `HTTP_READ_TIMEOUT_SECONDS` (default 120)
-- `HTTP_MAX_RETRIES` (default 4)
-- `HTTP_POOL_CONNECTIONS` (default 20)
-- `HTTP_POOL_MAXSIZE` (default 50)
+- `OPENAI_API_KEY` for LLM classification
+- `YOUTUBE_API_KEY` for exact channel median enrichment
+- `TWITTERAPI_IO_API_KEY` when `X_USE_TWITTERAPI_IO=true`
 
-Apify spend controls:
-- `APIFY_USE_CACHE` (default true) keeps query results locally and avoids rerunning the same query on later executions.
-- `APIFY_CACHE_DIR` (default `.cache/apify`) is where cached query results are stored.
+## Run
 
-Resume/continuity controls:
-- `PIPELINE_RESUME_ENABLED` (default true) resumes from the last completed query.
-- `PIPELINE_STATE_DIR` (default `.state`) stores checkpoint files (`state.json`, `videos.json`, `bridge.json`).
-
-YouTube channel stats cache:
-- `YOUTUBE_CHANNEL_CACHE_DIR` (default `.cache/youtube_channel_stats`)
-- `YOUTUBE_CHANNEL_CACHE_TTL_DAYS` (default 7)
-- `YOUTUBE_EXCLUDE_SHORTS_FOR_MEDIAN` (default true)
-- `YOUTUBE_MIN_VIDEO_SECONDS_FOR_MEDIAN` (default 180)
-
-### Important: actor input template
-
-`APIFY_ACTOR_INPUT_TEMPLATE` must match your chosen actor schema.
-
-Default template in `.env.example` works for many YouTube search actors:
-
-```json
-{"searchQueries":["{{query}}"],"maxResults":{{max_results}},"sort":"relevance","dateFilter":"year","type":"video"}
-```
-
-If your actor uses different fields, update this template only (no code changes needed).
-
-Transcript control:
-- `INCLUDE_TRANSCRIPT=false` (default) disables transcript usage in relevance checks and AI labeling context.
-- This reduces token usage and usually lowers runtime/cost.
-- If your actor supports transcript flags, the pipeline will set common keys like `includeTranscript=false` automatically.
-
-## 3) Google Sheets setup
-
-1. Create a Google service account in Google Cloud.
-2. Download JSON key to your project folder, e.g. `service_account.json`.
-3. Share the target Google Sheet with the service account email as Editor.
-4. Put the spreadsheet ID in `.env`.
-
-## 4) Run
+### Run YouTube scraper
 
 ```bash
-python pipeline.py
+source .venv/bin/activate
+python scrapers/youtube/pipeline.py
 ```
 
-The script creates/overwrites these tabs:
-- `videos`
-- `video_query_map`
-- `creator_scores`
+### Run X/Twitter scraper
 
-## Output details
+```bash
+source .venv/bin/activate
+python scrapers/twitter/x_pipeline.py
+```
 
-### `videos`
-Contains raw fields, AI labels, and computed metrics.
+## Reliability and Cost Controls
 
-Includes growth-inference label:
-- `growth_mechanism` (`comparison_led`, `workflow_led`, `opinion_led`, `news_led`, `roundup_led`, `tutorial_led`, `unknown`)
+Both scrapers support production-safe controls:
 
-### `video_query_map`
-Bridge table of which query/bucket surfaced each video.
+- Checkpoint resume after interruption
+- Local cache reuse
+- Per-run query limits
+- Retry/backoff for transient API issues
+- Google Sheets synchronization at end of run (or per query when enabled)
 
-### `creator_scores`
-Creator ranking derived from:
-- overperforming Claude videos
-- bucket coverage
-- number of Claude-related videos
-- median virality on Claude videos
+Primary control variables:
 
-## Notes
+- YouTube: `PIPELINE_RESUME_ENABLED`, `PIPELINE_STATE_DIR`, `APIFY_USE_CACHE`, `APIFY_CACHE_DIR`
+- X/Twitter: `X_PIPELINE_RESUME_ENABLED`, `X_PIPELINE_STATE_DIR`, `X_APIFY_USE_CACHE`, `X_APIFY_CACHE_DIR`, `X_MAX_QUERIES_PER_RUN`
 
-- The pipeline is video-first and derives creators from results.
-- `competitors_mentioned` is primarily rule-based from text.
-- `winner_claimed` is forced to `not_applicable` for non-comparison videos.
-- Requests are optimized with a persistent `requests.Session`, connection pooling, retries, and exponential backoff for transient Apify/API errors.
-- Equivalent query text is executed once per run (query dedup), then mapped back to all matching bucket/query variants.
-- Cached query responses are reused across runs to reduce repeat Apify actor executions.
-- After each completed query, the pipeline syncs Google Sheets and saves local checkpoint state.
-- If execution stops, rerun the script and it continues from the next unfinished query.
-- With transcript disabled, `is_claude_related` uses title/description only.
-- `channel_median_views_recent_10` uses exact latest 10 uploads per channel when `YOUTUBE_API_KEY` is set; otherwise it falls back to sample-based median from collected videos.
-- By default, median uses latest 10 long-form videos (Shorts excluded by duration threshold).
-- `channel_median_source` shows whether each row used `youtube_api_last10` or `fallback_in_dataset`.
+## Practical Struggles Encountered
 
-## YouTube API Quota (for exact median)
+The following scraper issues were encountered during implementation and test runs:
 
-Per channel enrichment requires approximately:
-- `channels.list`: 1 unit
-- `playlistItems.list`: 1 unit
-- `videos.list`: 1 unit
+1. Provider quota and credit limits (`402 credits not enough`) on some keys.
+2. Free-tier request throttling (`429`) requiring slower page cadence.
+3. Placeholder/no-result payloads that look structurally valid but contain no usable posts.
+4. Interrupted runs before final sync, which can make sheets appear stale even when data was scraped.
+5. Variable payload quality across query types (some broad queries return much lower valid-row rates).
 
-Total: about 3 quota units per unique channel (before cache).
-With default YouTube API quota of 10,000 units/day, this supports roughly 3,300 unique channels/day.
+Mitigations implemented in code and config:
+
+1. Checkpoint state and resume-first execution to avoid data loss.
+2. Cache layers for provider responses and labeling outputs.
+3. Query-level status instrumentation in `x_pipeline_status`.
+4. Guardrails for early stop on repeated failures or demo-only results.
+5. Recovery sync path to write already-scraped checkpoint data to Sheets.
+
+## Tradeoffs
+
+Design tradeoffs made for this hackathon build:
+
+1. `TwitterAPI.io` was used as primary source for practical data quality and pagination, trading off dependency on key credits and tier limits.
+2. Optional LLM classification improves semantic labeling quality, but can increase runtime and token cost.
+3. Strict validity filtering improves dataset cleanliness, but may drop ambiguous rows that could still hold weak signal.
+4. Resume and checkpoint consistency were prioritized over maximum single-run speed.
+5. Focus was kept on X/Twitter + YouTube first to ensure depth and operational quality before expanding to additional platforms.
+
+## Data Locations
+
+- YouTube checkpoints and cache are configured by `.env` paths.
+- X/Twitter stage outputs are written under `scrapers/twitter/data`.
+- X/Twitter checkpoint files are written under `scrapers/twitter/.state`.
 
 ## Troubleshooting
 
-- If Apify run fails: verify `APIFY_ACTOR_ID` and input template fields.
-- If no rows in Sheets: verify service account access and spreadsheet ID.
-- If OpenAI errors: verify API key, model name, and quota.
+- Provider errors: verify token/key values, quota, and rate limits.
+- Empty Sheets tabs: verify service account edit access to the target spreadsheet.
+- Interrupted run: rerun the same command with resume enabled.
+- Wrong file paths after refactor: verify `.env` uses `scrapers/...` paths.
+
+## Detailed Scraper Notes
+
+For X/Twitter-specific stage behavior and config details, see `scrapers/twitter/README.md`.

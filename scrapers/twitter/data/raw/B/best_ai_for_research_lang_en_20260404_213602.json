@@ -1,0 +1,21 @@
+{
+  "bucket_id": "B",
+  "bucket_name": "comparisons",
+  "query": "\"best AI for research\" lang:en",
+  "actor_input": {
+    "searchTerms": [
+      "\"best AI for research\" lang:en"
+    ],
+    "maxItems": 120
+  },
+  "actor_input_used": {},
+  "items": [],
+  "candidate_items_count": 0,
+  "valid_items_count": 0,
+  "skipped_demo_count": 0,
+  "skipped_invalid_count": 0,
+  "collect_failed": true,
+  "collection_status": "live_failed",
+  "warning": "",
+  "run_label": "20260404_213602"
+}

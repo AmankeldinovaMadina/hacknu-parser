@@ -147,7 +147,7 @@ class PipelineConfig:
         self.google_service_account_file = require_env("GOOGLE_SERVICE_ACCOUNT_FILE")
         self.google_sheets_spreadsheet_id = require_env("GOOGLE_SHEETS_SPREADSHEET_ID")
 
-        self.query_file = os.getenv("QUERY_FILE", "queries_only.txt")
+        self.query_file = os.getenv("QUERY_FILE", "scrapers/youtube/queries_only.txt")
 
 
 def require_env(key: str) -> str:

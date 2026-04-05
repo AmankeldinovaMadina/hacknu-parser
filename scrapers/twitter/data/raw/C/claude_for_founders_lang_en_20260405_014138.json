@@ -1,0 +1,2452 @@
+{
+  "bucket_id": "C",
+  "bucket_name": "workflows_use_cases",
+  "query": "\"Claude for founders\" lang:en",
+  "actor_input": {
+    "searchTerms": [
+      "\"Claude for founders\" lang:en"
+    ],
+    "maxItems": 50,
+    "sort": "Latest + Top",
+    "includeSearchTerms": true,
+    "tweetLanguage": "en"
+  },
+  "actor_input_used": {
+    "searchTerms": [
+      "\"Claude for founders\" lang:en"
+    ],
+    "maxItems": 50,
+    "sort": "Latest + Top",
+    "includeSearchTerms": true,
+    "tweetLanguage": "en"
+  },
+  "items": [
+    {
+      "type": "tweet",
+      "id": "1993929071185809649",
+      "url": "https://x.com/Technoflare0/status/1993929071185809649",
+      "twitterUrl": "https://twitter.com/Technoflare0/status/1993929071185809649",
+      "text": "Grok-4 Trend 🚨AI just got exposed.\nA new independent report shows Grok-4 is the most politically aligned&amp; fair AI model beating GPT-5 Gemini&amp; Claude.\nFor founders, this changes everything.\nFair AI=Better decisions =Faster growth.\n\n#AI #Grok4 #GPT5 #Startups #founders #ElonMusk https://t.co/lMEPbO2WZ1",
+      "source": "Twitter for iPhone",
+      "retweetCount": 0,
+      "replyCount": 0,
+      "likeCount": 0,
+      "quoteCount": 0,
+      "viewCount": 59,
+      "createdAt": "Thu Nov 27 06:25:10 +0000 2025",
+      "lang": "en",
+      "bookmarkCount": 0,
+      "isReply": false,
+      "inReplyToId": null,
+      "conversationId": "1993929071185809649",
+      "displayTextRange": [
+        0,
+        285
+      ],
+      "inReplyToUserId": null,
+      "inReplyToUsername": null,
+      "author": {
+        "type": "user",
+        "userName": "Technoflare0",
+        "url": "https://x.com/Technoflare0",
+        "twitterUrl": "https://twitter.com/Technoflare0",
+        "id": "1919714514175721475",
+        "name": "Founder Intelligence",
+        "isVerified": false,
+        "isBlueVerified": false,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/1997593216171044864/Jh_7eti__normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/1919714514175721475/1765098293",
+        "description": "",
+        "location": "",
+        "followers": 3,
+        "following": 30,
+        "status": "",
+        "canDm": false,
+        "canMediaTag": true,
+        "createdAt": "Tue May 06 11:23:26 +0000 2025",
+        "entities": {
+          "description": {
+            "urls": []
+          },
+          "url": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 26,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 61,
+        "statusesCount": 125,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [
+          "1993571413501133299"
+        ],
+        "profile_bio": {
+          "description": "AI • Tech • Founders\nDaily insights for builders who think bigger.\nHelping you scale smarter in the new era of intelligence.\nPartner → DM",
+          "entities": {
+            "description": {
+              "hashtags": [],
+              "symbols": [],
+              "timestamps": [],
+              "urls": [],
+              "user_mentions": []
+            },
+            "url": {
+              "hashtags": [],
+              "symbols": [],
+              "timestamps": [],
+              "urls": [
+                {
+                  "display_url": "shaharehan8.gumroad.com/l/tueju",
+                  "expanded_url": "https://shaharehan8.gumroad.com/l/tueju",
+                  "indices": [
+                    0,
+                    0
+                  ],
+                  "url": "https://t.co/MWQPr5KHFh"
+                }
+              ],
+              "user_mentions": []
+            }
+          }
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {
+        "media": [
+          {
+            "display_url": "pic.twitter.com/lMEPbO2WZ1",
+            "expanded_url": "https://twitter.com/Technoflare0/status/1993929071185809649/photo/1",
+            "ext_media_availability": {
+              "status": "Available"
+            },
+            "features": {
+              "large": {
+                "faces": [
+                  {
+                    "h": 194,
+                    "w": 194,
+                    "x": 15,
+                    "y": 83
+                  }
+                ]
+              },
+              "orig": {
+                "faces": [
+                  {
+                    "h": 194,
+                    "w": 194,
+                    "x": 15,
+                    "y": 83
+                  }
+                ]
+              }
+            },
+            "id_str": "1993929062356799489",
+            "indices": [
+              286,
+              309
+            ],
+            "media_key": "3_1993929062356799489",
+            "media_results": {
+              "id": "QXBpTWVkaWFSZXN1bHRzOgwAAQoAARur2+r9GtABCgACG6vb7Qta0PEAAA==",
+              "result": {
+                "__typename": "ApiMedia",
+                "id": "QXBpTWVkaWE6DAABCgABG6vb6v0a0AEKAAIbq9vtC1rQ8QAA",
+                "media_key": "3_1993929062356799489"
+              }
+            },
+            "media_url_https": "https://pbs.twimg.com/media/G6vb6v0a0AE3LXD.jpg",
+            "original_info": {
+              "focus_rects": [
+                {
+                  "h": 908,
+                  "w": 1622,
+                  "x": 0,
+                  "y": 342
+                },
+                {
+                  "h": 1250,
+                  "w": 1250,
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "h": 1250,
+                  "w": 1096,
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "h": 1250,
+                  "w": 625,
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "h": 1250,
+                  "w": 1622,
+                  "x": 0,
+                  "y": 0
+                }
+              ],
+              "height": 1250,
+              "width": 1622
+            },
+            "sizes": {
+              "large": {
+                "h": 1250,
+                "w": 1622
+              }
+            },
+            "type": "photo",
+            "url": "https://t.co/lMEPbO2WZ1"
+          }
+        ]
+      },
+      "card": null,
+      "place": {},
+      "entities": {
+        "hashtags": [
+          {
+            "indices": [
+              239,
+              242
+            ],
+            "text": "AI"
+          },
+          {
+            "indices": [
+              243,
+              249
+            ],
+            "text": "Grok4"
+          },
+          {
+            "indices": [
+              250,
+              255
+            ],
+            "text": "GPT5"
+          },
+          {
+            "indices": [
+              256,
+              265
+            ],
+            "text": "Startups"
+          },
+          {
+            "indices": [
+              266,
+              275
+            ],
+            "text": "founders"
+          },
+          {
+            "indices": [
+              276,
+              285
+            ],
+            "text": "ElonMusk"
+          }
+        ],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null,
+      "article": null
+    },
+    {
+      "type": "tweet",
+      "id": "1855464678543294592",
+      "url": "https://x.com/xine005/status/1855464678543294592",
+      "twitterUrl": "https://twitter.com/xine005/status/1855464678543294592",
+      "text": "For copywriters it's looking like:\n\nBye-bye ChatGPT.\nWelcome Claude.\n\nFor founders:\n\nBye-bye Copywriters. Welcome Claude.",
+      "source": "Twitter for iPhone",
+      "retweetCount": 0,
+      "replyCount": 1,
+      "likeCount": 3,
+      "quoteCount": 0,
+      "viewCount": 117,
+      "createdAt": "Sun Nov 10 04:17:06 +0000 2024",
+      "lang": "en",
+      "bookmarkCount": 0,
+      "isReply": false,
+      "inReplyToId": null,
+      "conversationId": "1855464678543294592",
+      "displayTextRange": [
+        0,
+        121
+      ],
+      "inReplyToUserId": null,
+      "inReplyToUsername": null,
+      "author": {
+        "type": "user",
+        "userName": "xine005",
+        "url": "https://x.com/xine005",
+        "twitterUrl": "https://twitter.com/xine005",
+        "id": "1587046366408105984",
+        "name": "Joy Kazi",
+        "isVerified": false,
+        "isBlueVerified": false,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/1776505883792650240/gpKAnr9G_normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/1587046366408105984/1739243788",
+        "description": "",
+        "location": "🇦🇪🇬🇧🇧🇩 | Case Studs ↓→",
+        "followers": 202,
+        "following": 103,
+        "status": "",
+        "canDm": true,
+        "canMediaTag": true,
+        "createdAt": "Mon Oct 31 11:39:00 +0000 2022",
+        "entities": {
+          "description": {
+            "urls": []
+          },
+          "url": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 13288,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 519,
+        "statusesCount": 8586,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [
+          "1860703075696336952"
+        ],
+        "profile_bio": {
+          "description": "Followers ≠ Clients | 7+ Founders Served | 4+ Yrs Of ✍🏻 | 5+ Yrs Of Calisthenics | Generated a Founder 4K Followers & 650+ Leads By Ghostwriting For His Acct",
+          "entities": {
+            "description": {
+              "hashtags": [],
+              "symbols": [],
+              "timestamps": [],
+              "urls": [],
+              "user_mentions": []
+            },
+            "url": {
+              "hashtags": [],
+              "symbols": [],
+              "timestamps": [],
+              "urls": [
+                {
+                  "display_url": "drive.google.com/drive/folders/…",
+                  "expanded_url": "http://drive.google.com/drive/folders/1dzcD8AZoTioBxNFuTqbiVV2wSV5FeYXf?usp=drive_link",
+                  "indices": [
+                    0,
+                    0
+                  ],
+                  "url": "https://t.co/aeINDLo4PJ"
+                }
+              ],
+              "user_mentions": []
+            }
+          }
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {},
+      "card": null,
+      "place": {},
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null,
+      "article": null
+    },
+    {
+      "type": "tweet",
+      "id": "1993929071185809649",
+      "url": "https://x.com/Technoflare0/status/1993929071185809649",
+      "twitterUrl": "https://twitter.com/Technoflare0/status/1993929071185809649",
+      "text": "Grok-4 Trend 🚨AI just got exposed.\nA new independent report shows Grok-4 is the most politically aligned&amp; fair AI model beating GPT-5 Gemini&amp; Claude.\nFor founders, this changes everything.\nFair AI=Better decisions =Faster growth.\n\n#AI #Grok4 #GPT5 #Startups #founders #ElonMusk https://t.co/lMEPbO2WZ1",
+      "source": "Twitter for iPhone",
+      "retweetCount": 0,
+      "replyCount": 0,
+      "likeCount": 0,
+      "quoteCount": 0,
+      "viewCount": 59,
+      "createdAt": "Thu Nov 27 06:25:10 +0000 2025",
+      "lang": "en",
+      "bookmarkCount": 0,
+      "isReply": false,
+      "inReplyToId": null,
+      "conversationId": "1993929071185809649",
+      "displayTextRange": [
+        0,
+        285
+      ],
+      "inReplyToUserId": null,
+      "inReplyToUsername": null,
+      "author": {
+        "type": "user",
+        "userName": "Technoflare0",
+        "url": "https://x.com/Technoflare0",
+        "twitterUrl": "https://twitter.com/Technoflare0",
+        "id": "1919714514175721475",
+        "name": "Founder Intelligence",
+        "isVerified": false,
+        "isBlueVerified": false,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/1997593216171044864/Jh_7eti__normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/1919714514175721475/1765098293",
+        "description": "",
+        "location": "",
+        "followers": 3,
+        "following": 30,
+        "status": "",
+        "canDm": false,
+        "canMediaTag": true,
+        "createdAt": "Tue May 06 11:23:26 +0000 2025",
+        "entities": {
+          "description": {
+            "urls": []
+          },
+          "url": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 26,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 61,
+        "statusesCount": 125,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [
+          "1993571413501133299"
+        ],
+        "profile_bio": {
+          "description": "AI • Tech • Founders\nDaily insights for builders who think bigger.\nHelping you scale smarter in the new era of intelligence.\nPartner → DM",
+          "entities": {
+            "description": {
+              "hashtags": [],
+              "symbols": [],
+              "urls": [],
+              "user_mentions": []
+            },
+            "url": {
+              "urls": [
+                {
+                  "display_url": "shaharehan8.gumroad.com/l/tueju",
+                  "expanded_url": "https://shaharehan8.gumroad.com/l/tueju",
+                  "indices": [
+                    0,
+                    23
+                  ],
+                  "url": "https://t.co/MWQPr5KHFh"
+                }
+              ]
+            }
+          }
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {
+        "media": [
+          {
+            "display_url": "pic.twitter.com/lMEPbO2WZ1",
+            "expanded_url": "https://twitter.com/Technoflare0/status/1993929071185809649/photo/1",
+            "ext_media_availability": {
+              "status": "Available"
+            },
+            "features": {
+              "large": {
+                "faces": [
+                  {
+                    "h": 194,
+                    "w": 194,
+                    "x": 15,
+                    "y": 83
+                  }
+                ]
+              },
+              "orig": {
+                "faces": [
+                  {
+                    "h": 194,
+                    "w": 194,
+                    "x": 15,
+                    "y": 83
+                  }
+                ]
+              }
+            },
+            "id_str": "1993929062356799489",
+            "indices": [
+              286,
+              309
+            ],
+            "media_key": "3_1993929062356799489",
+            "media_results": {
+              "id": "QXBpTWVkaWFSZXN1bHRzOgwAAQoAARur2+r9GtABCgACG6vb7Qta0PEAAA==",
+              "result": {
+                "__typename": "ApiMedia",
+                "id": "QXBpTWVkaWE6DAABCgABG6vb6v0a0AEKAAIbq9vtC1rQ8QAA",
+                "media_key": "3_1993929062356799489"
+              }
+            },
+            "media_url_https": "https://pbs.twimg.com/media/G6vb6v0a0AE3LXD.jpg",
+            "original_info": {
+              "focus_rects": [
+                {
+                  "h": 908,
+                  "w": 1622,
+                  "x": 0,
+                  "y": 342
+                },
+                {
+                  "h": 1250,
+                  "w": 1250,
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "h": 1250,
+                  "w": 1096,
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "h": 1250,
+                  "w": 625,
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "h": 1250,
+                  "w": 1622,
+                  "x": 0,
+                  "y": 0
+                }
+              ],
+              "height": 1250,
+              "width": 1622
+            },
+            "sizes": {
+              "large": {
+                "h": 1250,
+                "w": 1622
+              }
+            },
+            "type": "photo",
+            "url": "https://t.co/lMEPbO2WZ1"
+          }
+        ]
+      },
+      "card": null,
+      "place": {},
+      "entities": {
+        "hashtags": [
+          {
+            "indices": [
+              239,
+              242
+            ],
+            "text": "AI"
+          },
+          {
+            "indices": [
+              243,
+              249
+            ],
+            "text": "Grok4"
+          },
+          {
+            "indices": [
+              250,
+              255
+            ],
+            "text": "GPT5"
+          },
+          {
+            "indices": [
+              256,
+              265
+            ],
+            "text": "Startups"
+          },
+          {
+            "indices": [
+              266,
+              275
+            ],
+            "text": "founders"
+          },
+          {
+            "indices": [
+              276,
+              285
+            ],
+            "text": "ElonMusk"
+          }
+        ],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null,
+      "article": null
+    },
+    {
+      "type": "tweet",
+      "id": "1855464678543294592",
+      "url": "https://x.com/xine005/status/1855464678543294592",
+      "twitterUrl": "https://twitter.com/xine005/status/1855464678543294592",
+      "text": "For copywriters it's looking like:\n\nBye-bye ChatGPT.\nWelcome Claude.\n\nFor founders:\n\nBye-bye Copywriters. Welcome Claude.",
+      "source": "Twitter for iPhone",
+      "retweetCount": 0,
+      "replyCount": 1,
+      "likeCount": 3,
+      "quoteCount": 0,
+      "viewCount": 117,
+      "createdAt": "Sun Nov 10 04:17:06 +0000 2024",
+      "lang": "en",
+      "bookmarkCount": 0,
+      "isReply": false,
+      "inReplyToId": null,
+      "conversationId": "1855464678543294592",
+      "displayTextRange": [
+        0,
+        121
+      ],
+      "inReplyToUserId": null,
+      "inReplyToUsername": null,
+      "author": {
+        "type": "user",
+        "userName": "xine005",
+        "url": "https://x.com/xine005",
+        "twitterUrl": "https://twitter.com/xine005",
+        "id": "1587046366408105984",
+        "name": "Joy Kazi",
+        "isVerified": false,
+        "isBlueVerified": false,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/1776505883792650240/gpKAnr9G_normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/1587046366408105984/1739243788",
+        "description": "",
+        "location": "🇦🇪🇬🇧🇧🇩 | Case Studs ↓→",
+        "followers": 202,
+        "following": 103,
+        "status": "",
+        "canDm": true,
+        "canMediaTag": true,
+        "createdAt": "Mon Oct 31 11:39:00 +0000 2022",
+        "entities": {
+          "description": {
+            "urls": []
+          },
+          "url": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 13288,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 519,
+        "statusesCount": 8586,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [
+          "1860703075696336952"
+        ],
+        "profile_bio": {
+          "description": "Followers ≠ Clients | 7+ Founders Served | 4+ Yrs Of ✍🏻 | 5+ Yrs Of Calisthenics | Generated a Founder 4K Followers & 650+ Leads By Ghostwriting For His Acct",
+          "entities": {
+            "description": {
+              "hashtags": [],
+              "symbols": [],
+              "urls": [],
+              "user_mentions": []
+            },
+            "url": {
+              "urls": [
+                {
+                  "display_url": "drive.google.com/drive/folders/…",
+                  "expanded_url": "http://drive.google.com/drive/folders/1dzcD8AZoTioBxNFuTqbiVV2wSV5FeYXf?usp=drive_link",
+                  "indices": [
+                    0,
+                    23
+                  ],
+                  "url": "https://t.co/aeINDLo4PJ"
+                }
+              ]
+            }
+          }
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {},
+      "card": null,
+      "place": {},
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null,
+      "article": null
+    },
+    {
+      "type": "tweet",
+      "id": "1993929071185809649",
+      "url": "https://x.com/Technoflare0/status/1993929071185809649",
+      "twitterUrl": "https://twitter.com/Technoflare0/status/1993929071185809649",
+      "text": "Grok-4 Trend 🚨AI just got exposed.\nA new independent report shows Grok-4 is the most politically aligned&amp; fair AI model beating GPT-5 Gemini&amp; Claude.\nFor founders, this changes everything.\nFair AI=Better decisions =Faster growth.\n\n#AI #Grok4 #GPT5 #Startups #founders #ElonMusk https://t.co/lMEPbO2WZ1",
+      "source": "Twitter for iPhone",
+      "retweetCount": 0,
+      "replyCount": 0,
+      "likeCount": 0,
+      "quoteCount": 0,
+      "viewCount": 59,
+      "createdAt": "Thu Nov 27 06:25:10 +0000 2025",
+      "lang": "en",
+      "bookmarkCount": 0,
+      "isReply": false,
+      "inReplyToId": null,
+      "conversationId": "1993929071185809649",
+      "displayTextRange": [
+        0,
+        285
+      ],
+      "inReplyToUserId": null,
+      "inReplyToUsername": null,
+      "author": {
+        "type": "user",
+        "userName": "Technoflare0",
+        "url": "https://x.com/Technoflare0",
+        "twitterUrl": "https://twitter.com/Technoflare0",
+        "id": "1919714514175721475",
+        "name": "Founder Intelligence",
+        "isVerified": false,
+        "isBlueVerified": false,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/1997593216171044864/Jh_7eti__normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/1919714514175721475/1765098293",
+        "description": "",
+        "location": "",
+        "followers": 3,
+        "following": 30,
+        "status": "",
+        "canDm": false,
+        "canMediaTag": true,
+        "createdAt": "Tue May 06 11:23:26 +0000 2025",
+        "entities": {
+          "description": {
+            "urls": []
+          },
+          "url": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 26,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 61,
+        "statusesCount": 125,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [
+          "1993571413501133299"
+        ],
+        "profile_bio": {
+          "description": "AI • Tech • Founders\nDaily insights for builders who think bigger.\nHelping you scale smarter in the new era of intelligence.\nPartner → DM",
+          "entities": {
+            "description": {
+              "hashtags": [],
+              "symbols": [],
+              "urls": [],
+              "user_mentions": []
+            },
+            "url": {
+              "urls": [
+                {
+                  "display_url": "shaharehan8.gumroad.com/l/tueju",
+                  "expanded_url": "https://shaharehan8.gumroad.com/l/tueju",
+                  "indices": [
+                    0,
+                    23
+                  ],
+                  "url": "https://t.co/MWQPr5KHFh"
+                }
+              ]
+            }
+          }
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {
+        "media": [
+          {
+            "display_url": "pic.twitter.com/lMEPbO2WZ1",
+            "expanded_url": "https://twitter.com/Technoflare0/status/1993929071185809649/photo/1",
+            "ext_media_availability": {
+              "status": "Available"
+            },
+            "features": {
+              "large": {
+                "faces": [
+                  {
+                    "h": 194,
+                    "w": 194,
+                    "x": 15,
+                    "y": 83
+                  }
+                ]
+              },
+              "orig": {
+                "faces": [
+                  {
+                    "h": 194,
+                    "w": 194,
+                    "x": 15,
+                    "y": 83
+                  }
+                ]
+              }
+            },
+            "id_str": "1993929062356799489",
+            "indices": [
+              286,
+              309
+            ],
+            "media_key": "3_1993929062356799489",
+            "media_results": {
+              "id": "QXBpTWVkaWFSZXN1bHRzOgwAAQoAARur2+r9GtABCgACG6vb7Qta0PEAAA==",
+              "result": {
+                "__typename": "ApiMedia",
+                "id": "QXBpTWVkaWE6DAABCgABG6vb6v0a0AEKAAIbq9vtC1rQ8QAA",
+                "media_key": "3_1993929062356799489"
+              }
+            },
+            "media_url_https": "https://pbs.twimg.com/media/G6vb6v0a0AE3LXD.jpg",
+            "original_info": {
+              "focus_rects": [
+                {
+                  "h": 908,
+                  "w": 1622,
+                  "x": 0,
+                  "y": 342
+                },
+                {
+                  "h": 1250,
+                  "w": 1250,
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "h": 1250,
+                  "w": 1096,
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "h": 1250,
+                  "w": 625,
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "h": 1250,
+                  "w": 1622,
+                  "x": 0,
+                  "y": 0
+                }
+              ],
+              "height": 1250,
+              "width": 1622
+            },
+            "sizes": {
+              "large": {
+                "h": 1250,
+                "w": 1622
+              }
+            },
+            "type": "photo",
+            "url": "https://t.co/lMEPbO2WZ1"
+          }
+        ]
+      },
+      "card": null,
+      "place": {},
+      "entities": {
+        "hashtags": [
+          {
+            "indices": [
+              239,
+              242
+            ],
+            "text": "AI"
+          },
+          {
+            "indices": [
+              243,
+              249
+            ],
+            "text": "Grok4"
+          },
+          {
+            "indices": [
+              250,
+              255
+            ],
+            "text": "GPT5"
+          },
+          {
+            "indices": [
+              256,
+              265
+            ],
+            "text": "Startups"
+          },
+          {
+            "indices": [
+              266,
+              275
+            ],
+            "text": "founders"
+          },
+          {
+            "indices": [
+              276,
+              285
+            ],
+            "text": "ElonMusk"
+          }
+        ],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null,
+      "article": null
+    },
+    {
+      "type": "tweet",
+      "id": "1855464678543294592",
+      "url": "https://x.com/xine005/status/1855464678543294592",
+      "twitterUrl": "https://twitter.com/xine005/status/1855464678543294592",
+      "text": "For copywriters it's looking like:\n\nBye-bye ChatGPT.\nWelcome Claude.\n\nFor founders:\n\nBye-bye Copywriters. Welcome Claude.",
+      "source": "Twitter for iPhone",
+      "retweetCount": 0,
+      "replyCount": 1,
+      "likeCount": 3,
+      "quoteCount": 0,
+      "viewCount": 117,
+      "createdAt": "Sun Nov 10 04:17:06 +0000 2024",
+      "lang": "en",
+      "bookmarkCount": 0,
+      "isReply": false,
+      "inReplyToId": null,
+      "conversationId": "1855464678543294592",
+      "displayTextRange": [
+        0,
+        121
+      ],
+      "inReplyToUserId": null,
+      "inReplyToUsername": null,
+      "author": {
+        "type": "user",
+        "userName": "xine005",
+        "url": "https://x.com/xine005",
+        "twitterUrl": "https://twitter.com/xine005",
+        "id": "1587046366408105984",
+        "name": "Joy Kazi",
+        "isVerified": false,
+        "isBlueVerified": false,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/1776505883792650240/gpKAnr9G_normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/1587046366408105984/1739243788",
+        "description": "",
+        "location": "🇦🇪🇬🇧🇧🇩 | Case Studs ↓→",
+        "followers": 202,
+        "following": 103,
+        "status": "",
+        "canDm": true,
+        "canMediaTag": true,
+        "createdAt": "Mon Oct 31 11:39:00 +0000 2022",
+        "entities": {
+          "description": {
+            "urls": []
+          },
+          "url": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 13288,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 519,
+        "statusesCount": 8586,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [
+          "1860703075696336952"
+        ],
+        "profile_bio": {
+          "description": "Followers ≠ Clients | 7+ Founders Served | 4+ Yrs Of ✍🏻 | 5+ Yrs Of Calisthenics | Generated a Founder 4K Followers & 650+ Leads By Ghostwriting For His Acct",
+          "entities": {
+            "description": {
+              "hashtags": [],
+              "symbols": [],
+              "urls": [],
+              "user_mentions": []
+            },
+            "url": {
+              "urls": [
+                {
+                  "display_url": "drive.google.com/drive/folders/…",
+                  "expanded_url": "http://drive.google.com/drive/folders/1dzcD8AZoTioBxNFuTqbiVV2wSV5FeYXf?usp=drive_link",
+                  "indices": [
+                    0,
+                    23
+                  ],
+                  "url": "https://t.co/aeINDLo4PJ"
+                }
+              ]
+            }
+          }
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {},
+      "card": null,
+      "place": {},
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null,
+      "article": null
+    },
+    {
+      "type": "tweet",
+      "id": "1993929071185809649",
+      "url": "https://x.com/Technoflare0/status/1993929071185809649",
+      "twitterUrl": "https://twitter.com/Technoflare0/status/1993929071185809649",
+      "text": "Grok-4 Trend 🚨AI just got exposed.\nA new independent report shows Grok-4 is the most politically aligned&amp; fair AI model beating GPT-5 Gemini&amp; Claude.\nFor founders, this changes everything.\nFair AI=Better decisions =Faster growth.\n\n#AI #Grok4 #GPT5 #Startups #founders #ElonMusk https://t.co/lMEPbO2WZ1",
+      "source": "Twitter for iPhone",
+      "retweetCount": 0,
+      "replyCount": 0,
+      "likeCount": 0,
+      "quoteCount": 0,
+      "viewCount": 59,
+      "createdAt": "Thu Nov 27 06:25:10 +0000 2025",
+      "lang": "en",
+      "bookmarkCount": 0,
+      "isReply": false,
+      "inReplyToId": null,
+      "conversationId": "1993929071185809649",
+      "displayTextRange": [
+        0,
+        285
+      ],
+      "inReplyToUserId": null,
+      "inReplyToUsername": null,
+      "author": {
+        "type": "user",
+        "userName": "Technoflare0",
+        "url": "https://x.com/Technoflare0",
+        "twitterUrl": "https://twitter.com/Technoflare0",
+        "id": "1919714514175721475",
+        "name": "Founder Intelligence",
+        "isVerified": false,
+        "isBlueVerified": false,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/1997593216171044864/Jh_7eti__normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/1919714514175721475/1765098293",
+        "description": "",
+        "location": "",
+        "followers": 3,
+        "following": 30,
+        "status": "",
+        "canDm": false,
+        "canMediaTag": true,
+        "createdAt": "Tue May 06 11:23:26 +0000 2025",
+        "entities": {
+          "description": {
+            "urls": []
+          },
+          "url": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 26,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 61,
+        "statusesCount": 125,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [
+          "1993571413501133299"
+        ],
+        "profile_bio": {
+          "description": "AI • Tech • Founders\nDaily insights for builders who think bigger.\nHelping you scale smarter in the new era of intelligence.\nPartner → DM",
+          "entities": {
+            "description": {
+              "hashtags": [],
+              "symbols": [],
+              "urls": [],
+              "user_mentions": []
+            },
+            "url": {
+              "urls": [
+                {
+                  "display_url": "shaharehan8.gumroad.com/l/tueju",
+                  "expanded_url": "https://shaharehan8.gumroad.com/l/tueju",
+                  "indices": [
+                    0,
+                    23
+                  ],
+                  "url": "https://t.co/MWQPr5KHFh"
+                }
+              ]
+            }
+          }
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {
+        "media": [
+          {
+            "display_url": "pic.twitter.com/lMEPbO2WZ1",
+            "expanded_url": "https://twitter.com/Technoflare0/status/1993929071185809649/photo/1",
+            "ext_media_availability": {
+              "status": "Available"
+            },
+            "features": {
+              "large": {
+                "faces": [
+                  {
+                    "h": 194,
+                    "w": 194,
+                    "x": 15,
+                    "y": 83
+                  }
+                ]
+              },
+              "orig": {
+                "faces": [
+                  {
+                    "h": 194,
+                    "w": 194,
+                    "x": 15,
+                    "y": 83
+                  }
+                ]
+              }
+            },
+            "id_str": "1993929062356799489",
+            "indices": [
+              286,
+              309
+            ],
+            "media_key": "3_1993929062356799489",
+            "media_results": {
+              "id": "QXBpTWVkaWFSZXN1bHRzOgwAAQoAARur2+r9GtABCgACG6vb7Qta0PEAAA==",
+              "result": {
+                "__typename": "ApiMedia",
+                "id": "QXBpTWVkaWE6DAABCgABG6vb6v0a0AEKAAIbq9vtC1rQ8QAA",
+                "media_key": "3_1993929062356799489"
+              }
+            },
+            "media_url_https": "https://pbs.twimg.com/media/G6vb6v0a0AE3LXD.jpg",
+            "original_info": {
+              "focus_rects": [
+                {
+                  "h": 908,
+                  "w": 1622,
+                  "x": 0,
+                  "y": 342
+                },
+                {
+                  "h": 1250,
+                  "w": 1250,
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "h": 1250,
+                  "w": 1096,
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "h": 1250,
+                  "w": 625,
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "h": 1250,
+                  "w": 1622,
+                  "x": 0,
+                  "y": 0
+                }
+              ],
+              "height": 1250,
+              "width": 1622
+            },
+            "sizes": {
+              "large": {
+                "h": 1250,
+                "w": 1622
+              }
+            },
+            "type": "photo",
+            "url": "https://t.co/lMEPbO2WZ1"
+          }
+        ]
+      },
+      "card": null,
+      "place": {},
+      "entities": {
+        "hashtags": [
+          {
+            "indices": [
+              239,
+              242
+            ],
+            "text": "AI"
+          },
+          {
+            "indices": [
+              243,
+              249
+            ],
+            "text": "Grok4"
+          },
+          {
+            "indices": [
+              250,
+              255
+            ],
+            "text": "GPT5"
+          },
+          {
+            "indices": [
+              256,
+              265
+            ],
+            "text": "Startups"
+          },
+          {
+            "indices": [
+              266,
+              275
+            ],
+            "text": "founders"
+          },
+          {
+            "indices": [
+              276,
+              285
+            ],
+            "text": "ElonMusk"
+          }
+        ],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null,
+      "article": null
+    },
+    {
+      "type": "tweet",
+      "id": "1855464678543294592",
+      "url": "https://x.com/xine005/status/1855464678543294592",
+      "twitterUrl": "https://twitter.com/xine005/status/1855464678543294592",
+      "text": "For copywriters it's looking like:\n\nBye-bye ChatGPT.\nWelcome Claude.\n\nFor founders:\n\nBye-bye Copywriters. Welcome Claude.",
+      "source": "Twitter for iPhone",
+      "retweetCount": 0,
+      "replyCount": 1,
+      "likeCount": 3,
+      "quoteCount": 0,
+      "viewCount": 117,
+      "createdAt": "Sun Nov 10 04:17:06 +0000 2024",
+      "lang": "en",
+      "bookmarkCount": 0,
+      "isReply": false,
+      "inReplyToId": null,
+      "conversationId": "1855464678543294592",
+      "displayTextRange": [
+        0,
+        121
+      ],
+      "inReplyToUserId": null,
+      "inReplyToUsername": null,
+      "author": {
+        "type": "user",
+        "userName": "xine005",
+        "url": "https://x.com/xine005",
+        "twitterUrl": "https://twitter.com/xine005",
+        "id": "1587046366408105984",
+        "name": "Joy Kazi",
+        "isVerified": false,
+        "isBlueVerified": false,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/1776505883792650240/gpKAnr9G_normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/1587046366408105984/1739243788",
+        "description": "",
+        "location": "🇦🇪🇬🇧🇧🇩 | Case Studs ↓→",
+        "followers": 202,
+        "following": 103,
+        "status": "",
+        "canDm": true,
+        "canMediaTag": true,
+        "createdAt": "Mon Oct 31 11:39:00 +0000 2022",
+        "entities": {
+          "description": {
+            "urls": []
+          },
+          "url": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 13288,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 519,
+        "statusesCount": 8586,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [
+          "1860703075696336952"
+        ],
+        "profile_bio": {
+          "description": "Followers ≠ Clients | 7+ Founders Served | 4+ Yrs Of ✍🏻 | 5+ Yrs Of Calisthenics | Generated a Founder 4K Followers & 650+ Leads By Ghostwriting For His Acct",
+          "entities": {
+            "description": {
+              "hashtags": [],
+              "symbols": [],
+              "urls": [],
+              "user_mentions": []
+            },
+            "url": {
+              "urls": [
+                {
+                  "display_url": "drive.google.com/drive/folders/…",
+                  "expanded_url": "http://drive.google.com/drive/folders/1dzcD8AZoTioBxNFuTqbiVV2wSV5FeYXf?usp=drive_link",
+                  "indices": [
+                    0,
+                    23
+                  ],
+                  "url": "https://t.co/aeINDLo4PJ"
+                }
+              ]
+            }
+          }
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {},
+      "card": null,
+      "place": {},
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null,
+      "article": null
+    },
+    {
+      "type": "tweet",
+      "id": "1993929071185809649",
+      "url": "https://x.com/Technoflare0/status/1993929071185809649",
+      "twitterUrl": "https://twitter.com/Technoflare0/status/1993929071185809649",
+      "text": "Grok-4 Trend 🚨AI just got exposed.\nA new independent report shows Grok-4 is the most politically aligned&amp; fair AI model beating GPT-5 Gemini&amp; Claude.\nFor founders, this changes everything.\nFair AI=Better decisions =Faster growth.\n\n#AI #Grok4 #GPT5 #Startups #founders #ElonMusk https://t.co/lMEPbO2WZ1",
+      "source": "Twitter for iPhone",
+      "retweetCount": 0,
+      "replyCount": 0,
+      "likeCount": 0,
+      "quoteCount": 0,
+      "viewCount": 59,
+      "createdAt": "Thu Nov 27 06:25:10 +0000 2025",
+      "lang": "en",
+      "bookmarkCount": 0,
+      "isReply": false,
+      "inReplyToId": null,
+      "conversationId": "1993929071185809649",
+      "displayTextRange": [
+        0,
+        285
+      ],
+      "inReplyToUserId": null,
+      "inReplyToUsername": null,
+      "author": {
+        "type": "user",
+        "userName": "Technoflare0",
+        "url": "https://x.com/Technoflare0",
+        "twitterUrl": "https://twitter.com/Technoflare0",
+        "id": "1919714514175721475",
+        "name": "Founder Intelligence",
+        "isVerified": false,
+        "isBlueVerified": false,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/1997593216171044864/Jh_7eti__normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/1919714514175721475/1765098293",
+        "description": "",
+        "location": "",
+        "followers": 3,
+        "following": 30,
+        "status": "",
+        "canDm": false,
+        "canMediaTag": true,
+        "createdAt": "Tue May 06 11:23:26 +0000 2025",
+        "entities": {
+          "description": {
+            "urls": []
+          },
+          "url": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 26,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 61,
+        "statusesCount": 125,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [
+          "1993571413501133299"
+        ],
+        "profile_bio": {
+          "description": "AI • Tech • Founders\nDaily insights for builders who think bigger.\nHelping you scale smarter in the new era of intelligence.\nPartner → DM",
+          "entities": {
+            "description": {
+              "hashtags": [],
+              "symbols": [],
+              "urls": [],
+              "user_mentions": []
+            },
+            "url": {
+              "urls": [
+                {
+                  "display_url": "shaharehan8.gumroad.com/l/tueju",
+                  "expanded_url": "https://shaharehan8.gumroad.com/l/tueju",
+                  "indices": [
+                    0,
+                    23
+                  ],
+                  "url": "https://t.co/MWQPr5KHFh"
+                }
+              ]
+            }
+          }
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {
+        "media": [
+          {
+            "display_url": "pic.twitter.com/lMEPbO2WZ1",
+            "expanded_url": "https://twitter.com/Technoflare0/status/1993929071185809649/photo/1",
+            "ext_media_availability": {
+              "status": "Available"
+            },
+            "features": {
+              "large": {
+                "faces": [
+                  {
+                    "h": 194,
+                    "w": 194,
+                    "x": 15,
+                    "y": 83
+                  }
+                ]
+              },
+              "orig": {
+                "faces": [
+                  {
+                    "h": 194,
+                    "w": 194,
+                    "x": 15,
+                    "y": 83
+                  }
+                ]
+              }
+            },
+            "id_str": "1993929062356799489",
+            "indices": [
+              286,
+              309
+            ],
+            "media_key": "3_1993929062356799489",
+            "media_results": {
+              "id": "QXBpTWVkaWFSZXN1bHRzOgwAAQoAARur2+r9GtABCgACG6vb7Qta0PEAAA==",
+              "result": {
+                "__typename": "ApiMedia",
+                "id": "QXBpTWVkaWE6DAABCgABG6vb6v0a0AEKAAIbq9vtC1rQ8QAA",
+                "media_key": "3_1993929062356799489"
+              }
+            },
+            "media_url_https": "https://pbs.twimg.com/media/G6vb6v0a0AE3LXD.jpg",
+            "original_info": {
+              "focus_rects": [
+                {
+                  "h": 908,
+                  "w": 1622,
+                  "x": 0,
+                  "y": 342
+                },
+                {
+                  "h": 1250,
+                  "w": 1250,
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "h": 1250,
+                  "w": 1096,
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "h": 1250,
+                  "w": 625,
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "h": 1250,
+                  "w": 1622,
+                  "x": 0,
+                  "y": 0
+                }
+              ],
+              "height": 1250,
+              "width": 1622
+            },
+            "sizes": {
+              "large": {
+                "h": 1250,
+                "w": 1622
+              }
+            },
+            "type": "photo",
+            "url": "https://t.co/lMEPbO2WZ1"
+          }
+        ]
+      },
+      "card": null,
+      "place": {},
+      "entities": {
+        "hashtags": [
+          {
+            "indices": [
+              239,
+              242
+            ],
+            "text": "AI"
+          },
+          {
+            "indices": [
+              243,
+              249
+            ],
+            "text": "Grok4"
+          },
+          {
+            "indices": [
+              250,
+              255
+            ],
+            "text": "GPT5"
+          },
+          {
+            "indices": [
+              256,
+              265
+            ],
+            "text": "Startups"
+          },
+          {
+            "indices": [
+              266,
+              275
+            ],
+            "text": "founders"
+          },
+          {
+            "indices": [
+              276,
+              285
+            ],
+            "text": "ElonMusk"
+          }
+        ],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null,
+      "article": null
+    },
+    {
+      "type": "tweet",
+      "id": "1855464678543294592",
+      "url": "https://x.com/xine005/status/1855464678543294592",
+      "twitterUrl": "https://twitter.com/xine005/status/1855464678543294592",
+      "text": "For copywriters it's looking like:\n\nBye-bye ChatGPT.\nWelcome Claude.\n\nFor founders:\n\nBye-bye Copywriters. Welcome Claude.",
+      "source": "Twitter for iPhone",
+      "retweetCount": 0,
+      "replyCount": 1,
+      "likeCount": 3,
+      "quoteCount": 0,
+      "viewCount": 117,
+      "createdAt": "Sun Nov 10 04:17:06 +0000 2024",
+      "lang": "en",
+      "bookmarkCount": 0,
+      "isReply": false,
+      "inReplyToId": null,
+      "conversationId": "1855464678543294592",
+      "displayTextRange": [
+        0,
+        121
+      ],
+      "inReplyToUserId": null,
+      "inReplyToUsername": null,
+      "author": {
+        "type": "user",
+        "userName": "xine005",
+        "url": "https://x.com/xine005",
+        "twitterUrl": "https://twitter.com/xine005",
+        "id": "1587046366408105984",
+        "name": "Joy Kazi",
+        "isVerified": false,
+        "isBlueVerified": false,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/1776505883792650240/gpKAnr9G_normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/1587046366408105984/1739243788",
+        "description": "",
+        "location": "🇦🇪🇬🇧🇧🇩 | Case Studs ↓→",
+        "followers": 202,
+        "following": 103,
+        "status": "",
+        "canDm": true,
+        "canMediaTag": true,
+        "createdAt": "Mon Oct 31 11:39:00 +0000 2022",
+        "entities": {
+          "description": {
+            "urls": []
+          },
+          "url": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 13288,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 519,
+        "statusesCount": 8586,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [
+          "1860703075696336952"
+        ],
+        "profile_bio": {
+          "description": "Followers ≠ Clients | 7+ Founders Served | 4+ Yrs Of ✍🏻 | 5+ Yrs Of Calisthenics | Generated a Founder 4K Followers & 650+ Leads By Ghostwriting For His Acct",
+          "entities": {
+            "description": {
+              "hashtags": [],
+              "symbols": [],
+              "urls": [],
+              "user_mentions": []
+            },
+            "url": {
+              "urls": [
+                {
+                  "display_url": "drive.google.com/drive/folders/…",
+                  "expanded_url": "http://drive.google.com/drive/folders/1dzcD8AZoTioBxNFuTqbiVV2wSV5FeYXf?usp=drive_link",
+                  "indices": [
+                    0,
+                    23
+                  ],
+                  "url": "https://t.co/aeINDLo4PJ"
+                }
+              ]
+            }
+          }
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {},
+      "card": null,
+      "place": {},
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null,
+      "article": null
+    },
+    {
+      "type": "tweet",
+      "id": "1993929071185809649",
+      "url": "https://x.com/Technoflare0/status/1993929071185809649",
+      "twitterUrl": "https://twitter.com/Technoflare0/status/1993929071185809649",
+      "text": "Grok-4 Trend 🚨AI just got exposed.\nA new independent report shows Grok-4 is the most politically aligned&amp; fair AI model beating GPT-5 Gemini&amp; Claude.\nFor founders, this changes everything.\nFair AI=Better decisions =Faster growth.\n\n#AI #Grok4 #GPT5 #Startups #founders #ElonMusk https://t.co/lMEPbO2WZ1",
+      "source": "Twitter for iPhone",
+      "retweetCount": 0,
+      "replyCount": 0,
+      "likeCount": 0,
+      "quoteCount": 0,
+      "viewCount": 59,
+      "createdAt": "Thu Nov 27 06:25:10 +0000 2025",
+      "lang": "en",
+      "bookmarkCount": 0,
+      "isReply": false,
+      "inReplyToId": null,
+      "conversationId": "1993929071185809649",
+      "displayTextRange": [
+        0,
+        285
+      ],
+      "inReplyToUserId": null,
+      "inReplyToUsername": null,
+      "author": {
+        "type": "user",
+        "userName": "Technoflare0",
+        "url": "https://x.com/Technoflare0",
+        "twitterUrl": "https://twitter.com/Technoflare0",
+        "id": "1919714514175721475",
+        "name": "Founder Intelligence",
+        "isVerified": false,
+        "isBlueVerified": false,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/1997593216171044864/Jh_7eti__normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/1919714514175721475/1765098293",
+        "description": "",
+        "location": "",
+        "followers": 3,
+        "following": 30,
+        "status": "",
+        "canDm": false,
+        "canMediaTag": true,
+        "createdAt": "Tue May 06 11:23:26 +0000 2025",
+        "entities": {
+          "description": {
+            "urls": []
+          },
+          "url": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 26,
+        "hasCustomTimelines": true,
+        "isTranslator": true,
+        "mediaCount": 61,
+        "statusesCount": 125,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [
+          "1993571413501133299"
+        ],
+        "profile_bio": {
+          "description": "AI • Tech • Founders\nDaily insights for builders who think bigger.\nHelping you scale smarter in the new era of intelligence.\nPartner → DM",
+          "entities": {
+            "description": {
+              "hashtags": [],
+              "symbols": [],
+              "urls": [],
+              "user_mentions": []
+            },
+            "url": {
+              "urls": [
+                {
+                  "display_url": "shaharehan8.gumroad.com/l/tueju",
+                  "expanded_url": "https://shaharehan8.gumroad.com/l/tueju",
+                  "indices": [
+                    0,
+                    23
+                  ],
+                  "url": "https://t.co/MWQPr5KHFh"
+                }
+              ]
+            }
+          }
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {
+        "media": [
+          {
+            "display_url": "pic.twitter.com/lMEPbO2WZ1",
+            "expanded_url": "https://twitter.com/Technoflare0/status/1993929071185809649/photo/1",
+            "ext_media_availability": {
+              "status": "Available"
+            },
+            "features": {
+              "large": {
+                "faces": [
+                  {
+                    "h": 194,
+                    "w": 194,
+                    "x": 15,
+                    "y": 83
+                  }
+                ]
+              },
+              "orig": {
+                "faces": [
+                  {
+                    "h": 194,
+                    "w": 194,
+                    "x": 15,
+                    "y": 83
+                  }
+                ]
+              }
+            },
+            "id_str": "1993929062356799489",
+            "indices": [
+              286,
+              309
+            ],
+            "media_key": "3_1993929062356799489",
+            "media_results": {
+              "id": "QXBpTWVkaWFSZXN1bHRzOgwAAQoAARur2+r9GtABCgACG6vb7Qta0PEAAA==",
+              "result": {
+                "__typename": "ApiMedia",
+                "id": "QXBpTWVkaWE6DAABCgABG6vb6v0a0AEKAAIbq9vtC1rQ8QAA",
+                "media_key": "3_1993929062356799489"
+              }
+            },
+            "media_url_https": "https://pbs.twimg.com/media/G6vb6v0a0AE3LXD.jpg",
+            "original_info": {
+              "focus_rects": [
+                {
+                  "h": 908,
+                  "w": 1622,
+                  "x": 0,
+                  "y": 342
+                },
+                {
+                  "h": 1250,
+                  "w": 1250,
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "h": 1250,
+                  "w": 1096,
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "h": 1250,
+                  "w": 625,
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "h": 1250,
+                  "w": 1622,
+                  "x": 0,
+                  "y": 0
+                }
+              ],
+              "height": 1250,
+              "width": 1622
+            },
+            "sizes": {
+              "large": {
+                "h": 1250,
+                "w": 1622
+              }
+            },
+            "type": "photo",
+            "url": "https://t.co/lMEPbO2WZ1"
+          }
+        ]
+      },
+      "card": null,
+      "place": {},
+      "entities": {
+        "hashtags": [
+          {
+            "indices": [
+              239,
+              242
+            ],
+            "text": "AI"
+          },
+          {
+            "indices": [
+              243,
+              249
+            ],
+            "text": "Grok4"
+          },
+          {
+            "indices": [
+              250,
+              255
+            ],
+            "text": "GPT5"
+          },
+          {
+            "indices": [
+              256,
+              265
+            ],
+            "text": "Startups"
+          },
+          {
+            "indices": [
+              266,
+              275
+            ],
+            "text": "founders"
+          },
+          {
+            "indices": [
+              276,
+              285
+            ],
+            "text": "ElonMusk"
+          }
+        ],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null,
+      "article": null
+    },
+    {
+      "type": "tweet",
+      "id": "1855464678543294592",
+      "url": "https://x.com/xine005/status/1855464678543294592",
+      "twitterUrl": "https://twitter.com/xine005/status/1855464678543294592",
+      "text": "For copywriters it's looking like:\n\nBye-bye ChatGPT.\nWelcome Claude.\n\nFor founders:\n\nBye-bye Copywriters. Welcome Claude.",
+      "source": "Twitter for iPhone",
+      "retweetCount": 0,
+      "replyCount": 1,
+      "likeCount": 3,
+      "quoteCount": 0,
+      "viewCount": 117,
+      "createdAt": "Sun Nov 10 04:17:06 +0000 2024",
+      "lang": "en",
+      "bookmarkCount": 0,
+      "isReply": false,
+      "inReplyToId": null,
+      "conversationId": "1855464678543294592",
+      "displayTextRange": [
+        0,
+        121
+      ],
+      "inReplyToUserId": null,
+      "inReplyToUsername": null,
+      "author": {
+        "type": "user",
+        "userName": "xine005",
+        "url": "https://x.com/xine005",
+        "twitterUrl": "https://twitter.com/xine005",
+        "id": "1587046366408105984",
+        "name": "Joy Kazi",
+        "isVerified": false,
+        "isBlueVerified": false,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/1776505883792650240/gpKAnr9G_normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/1587046366408105984/1739243788",
+        "description": "",
+        "location": "🇦🇪🇬🇧🇧🇩 | Case Studs ↓→",
+        "followers": 202,
+        "following": 103,
+        "status": "",
+        "canDm": true,
+        "canMediaTag": true,
+        "createdAt": "Mon Oct 31 11:39:00 +0000 2022",
+        "entities": {
+          "description": {
+            "urls": []
+          },
+          "url": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 13288,
+        "hasCustomTimelines": true,
+        "isTranslator": true,
+        "mediaCount": 519,
+        "statusesCount": 8586,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [
+          "1860703075696336952"
+        ],
+        "profile_bio": {
+          "description": "Followers ≠ Clients | 7+ Founders Served | 4+ Yrs Of ✍🏻 | 5+ Yrs Of Calisthenics | Generated a Founder 4K Followers & 650+ Leads By Ghostwriting For His Acct",
+          "entities": {
+            "description": {
+              "hashtags": [],
+              "symbols": [],
+              "urls": [],
+              "user_mentions": []
+            },
+            "url": {
+              "urls": [
+                {
+                  "display_url": "drive.google.com/drive/folders/…",
+                  "expanded_url": "http://drive.google.com/drive/folders/1dzcD8AZoTioBxNFuTqbiVV2wSV5FeYXf?usp=drive_link",
+                  "indices": [
+                    0,
+                    23
+                  ],
+                  "url": "https://t.co/aeINDLo4PJ"
+                }
+              ]
+            }
+          }
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {},
+      "card": null,
+      "place": {},
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null,
+      "article": null
+    },
+    {
+      "type": "tweet",
+      "id": "1993929071185809649",
+      "url": "https://x.com/Technoflare0/status/1993929071185809649",
+      "twitterUrl": "https://twitter.com/Technoflare0/status/1993929071185809649",
+      "text": "Grok-4 Trend 🚨AI just got exposed.\nA new independent report shows Grok-4 is the most politically aligned&amp; fair AI model beating GPT-5 Gemini&amp; Claude.\nFor founders, this changes everything.\nFair AI=Better decisions =Faster growth.\n\n#AI #Grok4 #GPT5 #Startups #founders #ElonMusk https://t.co/lMEPbO2WZ1",
+      "source": "Twitter for iPhone",
+      "retweetCount": 0,
+      "replyCount": 0,
+      "likeCount": 0,
+      "quoteCount": 0,
+      "viewCount": 59,
+      "createdAt": "Thu Nov 27 06:25:10 +0000 2025",
+      "lang": "en",
+      "bookmarkCount": 0,
+      "isReply": false,
+      "inReplyToId": null,
+      "conversationId": "1993929071185809649",
+      "displayTextRange": [
+        0,
+        285
+      ],
+      "inReplyToUserId": null,
+      "inReplyToUsername": null,
+      "author": {
+        "type": "user",
+        "userName": "Technoflare0",
+        "url": "https://x.com/Technoflare0",
+        "twitterUrl": "https://twitter.com/Technoflare0",
+        "id": "1919714514175721475",
+        "name": "Founder Intelligence",
+        "isVerified": false,
+        "isBlueVerified": false,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/1997593216171044864/Jh_7eti__normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/1919714514175721475/1765098293",
+        "description": "",
+        "location": "",
+        "followers": 3,
+        "following": 30,
+        "status": "",
+        "canDm": false,
+        "canMediaTag": true,
+        "createdAt": "Tue May 06 11:23:26 +0000 2025",
+        "entities": {
+          "description": {
+            "urls": []
+          },
+          "url": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 26,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 61,
+        "statusesCount": 125,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [
+          "1993571413501133299"
+        ],
+        "profile_bio": {
+          "description": "AI • Tech • Founders\nDaily insights for builders who think bigger.\nHelping you scale smarter in the new era of intelligence.\nPartner → DM",
+          "entities": {
+            "description": {
+              "hashtags": [],
+              "symbols": [],
+              "urls": [],
+              "user_mentions": []
+            },
+            "url": {
+              "urls": [
+                {
+                  "display_url": "shaharehan8.gumroad.com/l/tueju",
+                  "expanded_url": "https://shaharehan8.gumroad.com/l/tueju",
+                  "indices": [
+                    0,
+                    23
+                  ],
+                  "url": "https://t.co/MWQPr5KHFh"
+                }
+              ]
+            }
+          }
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {
+        "media": [
+          {
+            "display_url": "pic.twitter.com/lMEPbO2WZ1",
+            "expanded_url": "https://twitter.com/Technoflare0/status/1993929071185809649/photo/1",
+            "ext_media_availability": {
+              "status": "Available"
+            },
+            "features": {
+              "large": {
+                "faces": [
+                  {
+                    "h": 194,
+                    "w": 194,
+                    "x": 15,
+                    "y": 83
+                  }
+                ]
+              },
+              "orig": {
+                "faces": [
+                  {
+                    "h": 194,
+                    "w": 194,
+                    "x": 15,
+                    "y": 83
+                  }
+                ]
+              }
+            },
+            "id_str": "1993929062356799489",
+            "indices": [
+              286,
+              309
+            ],
+            "media_key": "3_1993929062356799489",
+            "media_results": {
+              "id": "QXBpTWVkaWFSZXN1bHRzOgwAAQoAARur2+r9GtABCgACG6vb7Qta0PEAAA==",
+              "result": {
+                "__typename": "ApiMedia",
+                "id": "QXBpTWVkaWE6DAABCgABG6vb6v0a0AEKAAIbq9vtC1rQ8QAA",
+                "media_key": "3_1993929062356799489"
+              }
+            },
+            "media_url_https": "https://pbs.twimg.com/media/G6vb6v0a0AE3LXD.jpg",
+            "original_info": {
+              "focus_rects": [
+                {
+                  "h": 908,
+                  "w": 1622,
+                  "x": 0,
+                  "y": 342
+                },
+                {
+                  "h": 1250,
+                  "w": 1250,
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "h": 1250,
+                  "w": 1096,
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "h": 1250,
+                  "w": 625,
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "h": 1250,
+                  "w": 1622,
+                  "x": 0,
+                  "y": 0
+                }
+              ],
+              "height": 1250,
+              "width": 1622
+            },
+            "sizes": {
+              "large": {
+                "h": 1250,
+                "w": 1622
+              }
+            },
+            "type": "photo",
+            "url": "https://t.co/lMEPbO2WZ1"
+          }
+        ]
+      },
+      "card": null,
+      "place": {},
+      "entities": {
+        "hashtags": [
+          {
+            "indices": [
+              239,
+              242
+            ],
+            "text": "AI"
+          },
+          {
+            "indices": [
+              243,
+              249
+            ],
+            "text": "Grok4"
+          },
+          {
+            "indices": [
+              250,
+              255
+            ],
+            "text": "GPT5"
+          },
+          {
+            "indices": [
+              256,
+              265
+            ],
+            "text": "Startups"
+          },
+          {
+            "indices": [
+              266,
+              275
+            ],
+            "text": "founders"
+          },
+          {
+            "indices": [
+              276,
+              285
+            ],
+            "text": "ElonMusk"
+          }
+        ],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null,
+      "article": null
+    },
+    {
+      "type": "tweet",
+      "id": "1855464678543294592",
+      "url": "https://x.com/xine005/status/1855464678543294592",
+      "twitterUrl": "https://twitter.com/xine005/status/1855464678543294592",
+      "text": "For copywriters it's looking like:\n\nBye-bye ChatGPT.\nWelcome Claude.\n\nFor founders:\n\nBye-bye Copywriters. Welcome Claude.",
+      "source": "Twitter for iPhone",
+      "retweetCount": 0,
+      "replyCount": 1,
+      "likeCount": 3,
+      "quoteCount": 0,
+      "viewCount": 117,
+      "createdAt": "Sun Nov 10 04:17:06 +0000 2024",
+      "lang": "en",
+      "bookmarkCount": 0,
+      "isReply": false,
+      "inReplyToId": null,
+      "conversationId": "1855464678543294592",
+      "displayTextRange": [
+        0,
+        121
+      ],
+      "inReplyToUserId": null,
+      "inReplyToUsername": null,
+      "author": {
+        "type": "user",
+        "userName": "xine005",
+        "url": "https://x.com/xine005",
+        "twitterUrl": "https://twitter.com/xine005",
+        "id": "1587046366408105984",
+        "name": "Joy Kazi",
+        "isVerified": false,
+        "isBlueVerified": false,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/1776505883792650240/gpKAnr9G_normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/1587046366408105984/1739243788",
+        "description": "",
+        "location": "🇦🇪🇬🇧🇧🇩 | Case Studs ↓→",
+        "followers": 202,
+        "following": 103,
+        "status": "",
+        "canDm": true,
+        "canMediaTag": true,
+        "createdAt": "Mon Oct 31 11:39:00 +0000 2022",
+        "entities": {
+          "description": {
+            "urls": []
+          },
+          "url": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 13288,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 519,
+        "statusesCount": 8586,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [
+          "1860703075696336952"
+        ],
+        "profile_bio": {
+          "description": "Followers ≠ Clients | 7+ Founders Served | 4+ Yrs Of ✍🏻 | 5+ Yrs Of Calisthenics | Generated a Founder 4K Followers & 650+ Leads By Ghostwriting For His Acct",
+          "entities": {
+            "description": {
+              "hashtags": [],
+              "symbols": [],
+              "urls": [],
+              "user_mentions": []
+            },
+            "url": {
+              "urls": [
+                {
+                  "display_url": "drive.google.com/drive/folders/…",
+                  "expanded_url": "http://drive.google.com/drive/folders/1dzcD8AZoTioBxNFuTqbiVV2wSV5FeYXf?usp=drive_link",
+                  "indices": [
+                    0,
+                    23
+                  ],
+                  "url": "https://t.co/aeINDLo4PJ"
+                }
+              ]
+            }
+          }
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {},
+      "card": null,
+      "place": {},
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null,
+      "article": null
+    }
+  ],
+  "candidate_items_count": 14,
+  "valid_items_count": 14,
+  "skipped_demo_count": 0,
+  "skipped_no_results_count": 0,
+  "skipped_invalid_count": 0,
+  "collect_failed": false,
+  "collection_status": "twitterapi_live_success",
+  "warning": "",
+  "run_label": "20260405_014138"
+}

@@ -1,0 +1,49 @@
+{
+  "bucket_id": "BUGTEST",
+  "bucket_name": "bugfix_single_query",
+  "query": "\"Claude\" lang:en",
+  "actor_input": {
+    "searchTerms": [
+      "\"Claude\" lang:en"
+    ],
+    "maxItems": 10
+  },
+  "items": [
+    {
+      "demo": true
+    },
+    {
+      "demo": true
+    },
+    {
+      "demo": true
+    },
+    {
+      "demo": true
+    },
+    {
+      "demo": true
+    },
+    {
+      "demo": true
+    },
+    {
+      "demo": true
+    },
+    {
+      "demo": true
+    },
+    {
+      "demo": true
+    },
+    {
+      "demo": true
+    }
+  ],
+  "candidate_items_count": 10,
+  "valid_items_count": 0,
+  "skipped_demo_count": 10,
+  "skipped_invalid_count": 0,
+  "collect_failed": false,
+  "run_label": "20260404_211930"
+}

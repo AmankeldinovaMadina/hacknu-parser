@@ -1,0 +1,64 @@
+{
+  "bucket_id": "C",
+  "bucket_name": "workflows_use_cases",
+  "query": "\"Claude\" AND (productivity OR workflow OR automation) lang:en",
+  "actor_input": {
+    "searchTerms": [
+      "\"Claude\" AND (productivity OR workflow OR automation) lang:en"
+    ],
+    "maxItems": 50,
+    "sort": "Latest + Top",
+    "includeSearchTerms": true,
+    "tweetLanguage": "en"
+  },
+  "actor_input_used": {
+    "searchTerms": [
+      "\"Claude\" AND (productivity OR workflow OR automation) lang:en"
+    ],
+    "maxItems": 50,
+    "sort": "Latest + Top",
+    "includeSearchTerms": true,
+    "tweetLanguage": "en"
+  },
+  "items": [
+    {
+      "noResults": true
+    },
+    {
+      "noResults": true
+    },
+    {
+      "noResults": true
+    },
+    {
+      "noResults": true
+    },
+    {
+      "noResults": true
+    },
+    {
+      "noResults": true
+    },
+    {
+      "noResults": true
+    },
+    {
+      "noResults": true
+    },
+    {
+      "noResults": true
+    },
+    {
+      "noResults": true
+    }
+  ],
+  "candidate_items_count": 10,
+  "valid_items_count": 0,
+  "skipped_demo_count": 0,
+  "skipped_no_results_count": 10,
+  "skipped_invalid_count": 0,
+  "collect_failed": false,
+  "collection_status": "live_no_real_items",
+  "warning": "actor returned items but none looked like real tweets (demo_skipped=0, no_results_markers=10, invalid_skipped=0). Try sort=Top or Latest + Top and remove until: from queries.",
+  "run_label": "20260405_013121"
+}

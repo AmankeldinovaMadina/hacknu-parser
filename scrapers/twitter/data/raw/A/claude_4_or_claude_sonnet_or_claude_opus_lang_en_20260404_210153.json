@@ -1,0 +1,44 @@
+{
+  "bucket_id": "A",
+  "bucket_name": "direct_claude",
+  "query": "\"Claude 4\" OR \"Claude Sonnet\" OR \"Claude Opus\" lang:en",
+  "actor_input": {
+    "searchTerms": [
+      "\"Claude 4\" OR \"Claude Sonnet\" OR \"Claude Opus\" lang:en"
+    ],
+    "maxItems": 15
+  },
+  "items": [
+    {
+      "demo": true
+    },
+    {
+      "demo": true
+    },
+    {
+      "demo": true
+    },
+    {
+      "demo": true
+    },
+    {
+      "demo": true
+    },
+    {
+      "demo": true
+    },
+    {
+      "demo": true
+    },
+    {
+      "demo": true
+    },
+    {
+      "demo": true
+    },
+    {
+      "demo": true
+    }
+  ],
+  "run_label": "20260404_210153"
+}

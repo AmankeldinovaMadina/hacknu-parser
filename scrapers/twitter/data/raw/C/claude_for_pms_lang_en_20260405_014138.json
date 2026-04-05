@@ -1,0 +1,774 @@
+{
+  "bucket_id": "C",
+  "bucket_name": "workflows_use_cases",
+  "query": "\"Claude for PMs\" lang:en",
+  "actor_input": {
+    "searchTerms": [
+      "\"Claude for PMs\" lang:en"
+    ],
+    "maxItems": 50,
+    "sort": "Latest + Top",
+    "includeSearchTerms": true,
+    "tweetLanguage": "en"
+  },
+  "actor_input_used": {
+    "searchTerms": [
+      "\"Claude for PMs\" lang:en"
+    ],
+    "maxItems": 50,
+    "sort": "Latest + Top",
+    "includeSearchTerms": true,
+    "tweetLanguage": "en"
+  },
+  "items": [
+    {
+      "type": "tweet",
+      "id": "2029719338987704717",
+      "url": "https://x.com/TheRiverCard/status/2029719338987704717",
+      "twitterUrl": "https://twitter.com/TheRiverCard/status/2029719338987704717",
+      "text": "There is no claude for PMs. There is only one thing - Claude for builders.\n\nLikely two roles will be prevalent - builders and sellers.",
+      "source": "Twitter for iPhone",
+      "retweetCount": 0,
+      "replyCount": 0,
+      "likeCount": 1,
+      "quoteCount": 0,
+      "viewCount": 28,
+      "createdAt": "Fri Mar 06 00:42:55 +0000 2026",
+      "lang": "en",
+      "bookmarkCount": 0,
+      "isReply": false,
+      "inReplyToId": null,
+      "conversationId": "2029719338987704717",
+      "displayTextRange": [
+        0,
+        134
+      ],
+      "inReplyToUserId": null,
+      "inReplyToUsername": null,
+      "author": {
+        "type": "user",
+        "userName": "TheRiverCard",
+        "url": "https://x.com/TheRiverCard",
+        "twitterUrl": "https://twitter.com/TheRiverCard",
+        "id": "31101346",
+        "name": "Niraj Kothawade",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/1485064199391031297/Ak-Vq9hC_normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/31101346/1609732957",
+        "description": "",
+        "location": "",
+        "followers": 264,
+        "following": 126,
+        "status": "",
+        "canDm": true,
+        "canMediaTag": false,
+        "createdAt": "Tue Apr 14 11:26:44 +0000 2009",
+        "entities": {
+          "description": {
+            "urls": []
+          },
+          "url": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 1219,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 140,
+        "statusesCount": 1639,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [
+          "2024440767255892141"
+        ],
+        "profile_bio": {
+          "description": "",
+          "entities": {
+            "description": {
+              "hashtags": [],
+              "symbols": [],
+              "urls": [],
+              "user_mentions": []
+            },
+            "url": {
+              "urls": [
+                {
+                  "display_url": "masterprep.ai",
+                  "expanded_url": "http://masterprep.ai",
+                  "indices": [
+                    0,
+                    23
+                  ],
+                  "url": "https://t.co/U4zu9V0CL5"
+                }
+              ]
+            }
+          }
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {},
+      "card": null,
+      "place": {},
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null,
+      "article": null
+    },
+    {
+      "type": "tweet",
+      "id": "2029719338987704717",
+      "url": "https://x.com/TheRiverCard/status/2029719338987704717",
+      "twitterUrl": "https://twitter.com/TheRiverCard/status/2029719338987704717",
+      "text": "There is no claude for PMs. There is only one thing - Claude for builders.\n\nLikely two roles will be prevalent - builders and sellers.",
+      "source": "Twitter for iPhone",
+      "retweetCount": 0,
+      "replyCount": 0,
+      "likeCount": 1,
+      "quoteCount": 0,
+      "viewCount": 28,
+      "createdAt": "Fri Mar 06 00:42:55 +0000 2026",
+      "lang": "en",
+      "bookmarkCount": 0,
+      "isReply": false,
+      "inReplyToId": null,
+      "conversationId": "2029719338987704717",
+      "displayTextRange": [
+        0,
+        134
+      ],
+      "inReplyToUserId": null,
+      "inReplyToUsername": null,
+      "author": {
+        "type": "user",
+        "userName": "TheRiverCard",
+        "url": "https://x.com/TheRiverCard",
+        "twitterUrl": "https://twitter.com/TheRiverCard",
+        "id": "31101346",
+        "name": "Niraj Kothawade",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/1485064199391031297/Ak-Vq9hC_normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/31101346/1609732957",
+        "description": "",
+        "location": "",
+        "followers": 264,
+        "following": 126,
+        "status": "",
+        "canDm": true,
+        "canMediaTag": false,
+        "createdAt": "Tue Apr 14 11:26:44 +0000 2009",
+        "entities": {
+          "description": {
+            "urls": []
+          },
+          "url": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 1219,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 140,
+        "statusesCount": 1639,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [
+          "2024440767255892141"
+        ],
+        "profile_bio": {
+          "description": "",
+          "entities": {
+            "description": {
+              "hashtags": [],
+              "symbols": [],
+              "timestamps": [],
+              "urls": [],
+              "user_mentions": []
+            },
+            "url": {
+              "hashtags": [],
+              "symbols": [],
+              "timestamps": [],
+              "urls": [
+                {
+                  "display_url": "masterprep.ai",
+                  "expanded_url": "http://masterprep.ai",
+                  "indices": [
+                    0,
+                    0
+                  ],
+                  "url": "https://t.co/U4zu9V0CL5"
+                }
+              ],
+              "user_mentions": []
+            }
+          }
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {},
+      "card": null,
+      "place": {},
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null,
+      "article": null
+    },
+    {
+      "type": "tweet",
+      "id": "2029719338987704717",
+      "url": "https://x.com/TheRiverCard/status/2029719338987704717",
+      "twitterUrl": "https://twitter.com/TheRiverCard/status/2029719338987704717",
+      "text": "There is no claude for PMs. There is only one thing - Claude for builders.\n\nLikely two roles will be prevalent - builders and sellers.",
+      "source": "Twitter for iPhone",
+      "retweetCount": 0,
+      "replyCount": 0,
+      "likeCount": 1,
+      "quoteCount": 0,
+      "viewCount": 28,
+      "createdAt": "Fri Mar 06 00:42:55 +0000 2026",
+      "lang": "en",
+      "bookmarkCount": 0,
+      "isReply": false,
+      "inReplyToId": null,
+      "conversationId": "2029719338987704717",
+      "displayTextRange": [
+        0,
+        134
+      ],
+      "inReplyToUserId": null,
+      "inReplyToUsername": null,
+      "author": {
+        "type": "user",
+        "userName": "TheRiverCard",
+        "url": "https://x.com/TheRiverCard",
+        "twitterUrl": "https://twitter.com/TheRiverCard",
+        "id": "31101346",
+        "name": "Niraj Kothawade",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/1485064199391031297/Ak-Vq9hC_normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/31101346/1609732957",
+        "description": "",
+        "location": "",
+        "followers": 264,
+        "following": 126,
+        "status": "",
+        "canDm": true,
+        "canMediaTag": false,
+        "createdAt": "Tue Apr 14 11:26:44 +0000 2009",
+        "entities": {
+          "description": {
+            "urls": []
+          },
+          "url": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 1219,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 140,
+        "statusesCount": 1639,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [
+          "2024440767255892141"
+        ],
+        "profile_bio": {
+          "description": "",
+          "entities": {
+            "description": {
+              "hashtags": [],
+              "symbols": [],
+              "urls": [],
+              "user_mentions": []
+            },
+            "url": {
+              "urls": [
+                {
+                  "display_url": "masterprep.ai",
+                  "expanded_url": "http://masterprep.ai",
+                  "indices": [
+                    0,
+                    23
+                  ],
+                  "url": "https://t.co/U4zu9V0CL5"
+                }
+              ]
+            }
+          }
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {},
+      "card": null,
+      "place": {},
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null,
+      "article": null
+    },
+    {
+      "type": "tweet",
+      "id": "2029719338987704717",
+      "url": "https://x.com/TheRiverCard/status/2029719338987704717",
+      "twitterUrl": "https://twitter.com/TheRiverCard/status/2029719338987704717",
+      "text": "There is no claude for PMs. There is only one thing - Claude for builders.\n\nLikely two roles will be prevalent - builders and sellers.",
+      "source": "Twitter for iPhone",
+      "retweetCount": 0,
+      "replyCount": 0,
+      "likeCount": 1,
+      "quoteCount": 0,
+      "viewCount": 28,
+      "createdAt": "Fri Mar 06 00:42:55 +0000 2026",
+      "lang": "en",
+      "bookmarkCount": 0,
+      "isReply": false,
+      "inReplyToId": null,
+      "conversationId": "2029719338987704717",
+      "displayTextRange": [
+        0,
+        134
+      ],
+      "inReplyToUserId": null,
+      "inReplyToUsername": null,
+      "author": {
+        "type": "user",
+        "userName": "TheRiverCard",
+        "url": "https://x.com/TheRiverCard",
+        "twitterUrl": "https://twitter.com/TheRiverCard",
+        "id": "31101346",
+        "name": "Niraj Kothawade",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/1485064199391031297/Ak-Vq9hC_normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/31101346/1609732957",
+        "description": "",
+        "location": "",
+        "followers": 264,
+        "following": 126,
+        "status": "",
+        "canDm": true,
+        "canMediaTag": false,
+        "createdAt": "Tue Apr 14 11:26:44 +0000 2009",
+        "entities": {
+          "description": {
+            "urls": []
+          },
+          "url": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 1219,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 140,
+        "statusesCount": 1639,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [
+          "2024440767255892141"
+        ],
+        "profile_bio": {
+          "description": "",
+          "entities": {
+            "description": {
+              "hashtags": [],
+              "symbols": [],
+              "urls": [],
+              "user_mentions": []
+            },
+            "url": {
+              "urls": [
+                {
+                  "display_url": "masterprep.ai",
+                  "expanded_url": "http://masterprep.ai",
+                  "indices": [
+                    0,
+                    23
+                  ],
+                  "url": "https://t.co/U4zu9V0CL5"
+                }
+              ]
+            }
+          }
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {},
+      "card": null,
+      "place": {},
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null,
+      "article": null
+    },
+    {
+      "type": "tweet",
+      "id": "2029719338987704717",
+      "url": "https://x.com/TheRiverCard/status/2029719338987704717",
+      "twitterUrl": "https://twitter.com/TheRiverCard/status/2029719338987704717",
+      "text": "There is no claude for PMs. There is only one thing - Claude for builders.\n\nLikely two roles will be prevalent - builders and sellers.",
+      "source": "Twitter for iPhone",
+      "retweetCount": 0,
+      "replyCount": 0,
+      "likeCount": 1,
+      "quoteCount": 0,
+      "viewCount": 28,
+      "createdAt": "Fri Mar 06 00:42:55 +0000 2026",
+      "lang": "en",
+      "bookmarkCount": 0,
+      "isReply": false,
+      "inReplyToId": null,
+      "conversationId": "2029719338987704717",
+      "displayTextRange": [
+        0,
+        134
+      ],
+      "inReplyToUserId": null,
+      "inReplyToUsername": null,
+      "author": {
+        "type": "user",
+        "userName": "TheRiverCard",
+        "url": "https://x.com/TheRiverCard",
+        "twitterUrl": "https://twitter.com/TheRiverCard",
+        "id": "31101346",
+        "name": "Niraj Kothawade",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/1485064199391031297/Ak-Vq9hC_normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/31101346/1609732957",
+        "description": "",
+        "location": "",
+        "followers": 264,
+        "following": 126,
+        "status": "",
+        "canDm": true,
+        "canMediaTag": false,
+        "createdAt": "Tue Apr 14 11:26:44 +0000 2009",
+        "entities": {
+          "description": {
+            "urls": []
+          },
+          "url": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 1219,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 140,
+        "statusesCount": 1639,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [
+          "2024440767255892141"
+        ],
+        "profile_bio": {
+          "description": "",
+          "entities": {
+            "description": {
+              "hashtags": [],
+              "symbols": [],
+              "urls": [],
+              "user_mentions": []
+            },
+            "url": {
+              "urls": [
+                {
+                  "display_url": "masterprep.ai",
+                  "expanded_url": "http://masterprep.ai",
+                  "indices": [
+                    0,
+                    23
+                  ],
+                  "url": "https://t.co/U4zu9V0CL5"
+                }
+              ]
+            }
+          }
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {},
+      "card": null,
+      "place": {},
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null,
+      "article": null
+    },
+    {
+      "type": "tweet",
+      "id": "2029719338987704717",
+      "url": "https://x.com/TheRiverCard/status/2029719338987704717",
+      "twitterUrl": "https://twitter.com/TheRiverCard/status/2029719338987704717",
+      "text": "There is no claude for PMs. There is only one thing - Claude for builders.\n\nLikely two roles will be prevalent - builders and sellers.",
+      "source": "Twitter for iPhone",
+      "retweetCount": 0,
+      "replyCount": 0,
+      "likeCount": 1,
+      "quoteCount": 0,
+      "viewCount": 28,
+      "createdAt": "Fri Mar 06 00:42:55 +0000 2026",
+      "lang": "en",
+      "bookmarkCount": 0,
+      "isReply": false,
+      "inReplyToId": null,
+      "conversationId": "2029719338987704717",
+      "displayTextRange": [
+        0,
+        134
+      ],
+      "inReplyToUserId": null,
+      "inReplyToUsername": null,
+      "author": {
+        "type": "user",
+        "userName": "TheRiverCard",
+        "url": "https://x.com/TheRiverCard",
+        "twitterUrl": "https://twitter.com/TheRiverCard",
+        "id": "31101346",
+        "name": "Niraj Kothawade",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/1485064199391031297/Ak-Vq9hC_normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/31101346/1609732957",
+        "description": "",
+        "location": "",
+        "followers": 264,
+        "following": 126,
+        "status": "",
+        "canDm": true,
+        "canMediaTag": false,
+        "createdAt": "Tue Apr 14 11:26:44 +0000 2009",
+        "entities": {
+          "description": {
+            "urls": []
+          },
+          "url": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 1219,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 140,
+        "statusesCount": 1639,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [
+          "2024440767255892141"
+        ],
+        "profile_bio": {
+          "description": "",
+          "entities": {
+            "description": {
+              "hashtags": [],
+              "symbols": [],
+              "urls": [],
+              "user_mentions": []
+            },
+            "url": {
+              "urls": [
+                {
+                  "display_url": "masterprep.ai",
+                  "expanded_url": "http://masterprep.ai",
+                  "indices": [
+                    0,
+                    23
+                  ],
+                  "url": "https://t.co/U4zu9V0CL5"
+                }
+              ]
+            }
+          }
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {},
+      "card": null,
+      "place": {},
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null,
+      "article": null
+    },
+    {
+      "type": "tweet",
+      "id": "2029719338987704717",
+      "url": "https://x.com/TheRiverCard/status/2029719338987704717",
+      "twitterUrl": "https://twitter.com/TheRiverCard/status/2029719338987704717",
+      "text": "There is no claude for PMs. There is only one thing - Claude for builders.\n\nLikely two roles will be prevalent - builders and sellers.",
+      "source": "Twitter for iPhone",
+      "retweetCount": 0,
+      "replyCount": 0,
+      "likeCount": 1,
+      "quoteCount": 0,
+      "viewCount": 28,
+      "createdAt": "Fri Mar 06 00:42:55 +0000 2026",
+      "lang": "en",
+      "bookmarkCount": 0,
+      "isReply": false,
+      "inReplyToId": null,
+      "conversationId": "2029719338987704717",
+      "displayTextRange": [
+        0,
+        134
+      ],
+      "inReplyToUserId": null,
+      "inReplyToUsername": null,
+      "author": {
+        "type": "user",
+        "userName": "TheRiverCard",
+        "url": "https://x.com/TheRiverCard",
+        "twitterUrl": "https://twitter.com/TheRiverCard",
+        "id": "31101346",
+        "name": "Niraj Kothawade",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/1485064199391031297/Ak-Vq9hC_normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/31101346/1609732957",
+        "description": "",
+        "location": "",
+        "followers": 264,
+        "following": 126,
+        "status": "",
+        "canDm": true,
+        "canMediaTag": false,
+        "createdAt": "Tue Apr 14 11:26:44 +0000 2009",
+        "entities": {
+          "description": {
+            "urls": []
+          },
+          "url": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 1219,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 140,
+        "statusesCount": 1639,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [
+          "2024440767255892141"
+        ],
+        "profile_bio": {
+          "description": "",
+          "entities": {
+            "description": {
+              "hashtags": [],
+              "symbols": [],
+              "urls": [],
+              "user_mentions": []
+            },
+            "url": {
+              "urls": [
+                {
+                  "display_url": "masterprep.ai",
+                  "expanded_url": "http://masterprep.ai",
+                  "indices": [
+                    0,
+                    23
+                  ],
+                  "url": "https://t.co/U4zu9V0CL5"
+                }
+              ]
+            }
+          }
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {},
+      "card": null,
+      "place": {},
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null,
+      "article": null
+    }
+  ],
+  "candidate_items_count": 7,
+  "valid_items_count": 7,
+  "skipped_demo_count": 0,
+  "skipped_no_results_count": 0,
+  "skipped_invalid_count": 0,
+  "collect_failed": false,
+  "collection_status": "twitterapi_live_success",
+  "warning": "",
+  "run_label": "20260405_014138"
+}

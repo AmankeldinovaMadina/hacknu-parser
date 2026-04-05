@@ -1,0 +1,61 @@
+{
+  "bucket_id": "VALTEST",
+  "bucket_name": "valuable_fields_test",
+  "query": "\"Claude\" lang:en",
+  "actor_input": {
+    "searchTerms": [
+      "\"Claude\" lang:en"
+    ],
+    "maxItems": 20,
+    "sort": "Latest + Top",
+    "tweetLanguage": "en"
+  },
+  "actor_input_used": {
+    "searchTerms": [
+      "\"Claude\" lang:en"
+    ],
+    "maxItems": 20,
+    "sort": "Latest + Top",
+    "tweetLanguage": "en"
+  },
+  "items": [
+    {
+      "demo": true
+    },
+    {
+      "demo": true
+    },
+    {
+      "demo": true
+    },
+    {
+      "demo": true
+    },
+    {
+      "demo": true
+    },
+    {
+      "demo": true
+    },
+    {
+      "demo": true
+    },
+    {
+      "demo": true
+    },
+    {
+      "demo": true
+    },
+    {
+      "demo": true
+    }
+  ],
+  "candidate_items_count": 10,
+  "valid_items_count": 0,
+  "skipped_demo_count": 10,
+  "skipped_invalid_count": 0,
+  "collect_failed": false,
+  "collection_status": "live_no_real_items",
+  "warning": "actor returned items but none looked like real tweets (demo_skipped=10, invalid_skipped=0). Try sort=Top or Latest + Top and remove until: from queries.",
+  "run_label": "20260404_215410"
+}
