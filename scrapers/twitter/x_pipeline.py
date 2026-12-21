@@ -518,6 +518,10 @@ def run_apify_actor(
         time.sleep(3)
 
 
+class TwitterAPIServiceDiscontinued(RuntimeError):
+    """The configured TwitterAPI.io search service is permanently unavailable."""
+
+
 def run_twitterapi_search(
     session: requests.Session,
     cfg: PipelineConfig,
@@ -553,6 +557,14 @@ def run_twitterapi_search(
             params=params,
             timeout=(cfg.http_connect_timeout_seconds, cfg.http_read_timeout_seconds),
         )
+        if (
+            resp.status_code == 410
+            and cfg.twitterapi_base_url.rstrip("/").lower() == "https://api.twitterapi.io"
+        ):
+            raise TwitterAPIServiceDiscontinued(
+                "TwitterAPI.io advanced search was discontinued (HTTP 410). "
+                "Stopping before syncing this query. Check the collection provider."
+            )
         if resp.status_code >= 400:
             body = (resp.text or "")[:500]
             raise RuntimeError(
@@ -1741,6 +1753,9 @@ def execute_pipeline() -> None:
                 query,
                 actor_inputs,
             )
+        except TwitterAPIServiceDiscontinued:
+            # A normal collection failure still clears and rewrites the Sheets tabs.
+            raise
         except Exception as e:
             print(f"  collect failed: {e}")
             collect_failed = True
